@@ -7,4 +7,4 @@ This is just general information about our project (✿◠‿◠)
 Players: Singleplayer\
 Perspective: First Person\
 Theme: Size control\
-Main Mechanic: [undecided]\
+Main Mechanic: [undecided]
