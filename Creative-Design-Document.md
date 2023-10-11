@@ -20,6 +20,8 @@ This is the creative design documentation for our project. This will include:
 ### Must:
 > Player Movement, Shrink Ray, Growth Ray, Map, Objective
 ### Should:
-> Collectables, Mirrors, Meneus, Puzzles, UI, Win State
+> Collectables, Mirrors, Meneus, Puzzles, UI, Win State, Weight Difference Based On Size
 ### Could:
-> Visual Indications - Shaders/particles, Audio Indication - Sound Effects & Voice Lines, Lose State, Enemy AI, Additional Levels, Cutscenes, 
+> Visual Indications - Shaders/particles, Audio Indication - Sound Effects & Voice Lines, Lose State, Enemy AI, Additional Levels, Cutscenes, Assets, Animations, Credits, Physics-Based Puzzles
+### Wont:
+> Uncontrollable Player Size Change, Jiggle Physics, Complex Story, Multiple Levels, Combat
