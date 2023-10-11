@@ -20,7 +20,6 @@ This is the technical design documentation for our project. This will include:
 ## Items & Collectables
 
 ### Shrink and Growth Ray
-[Write about the shrink ray item here - including diagrams & pseudocode]
 ![Shrink and Growth Ray UML Diagram](file:///D:/Year%203/Commercial%20Games%20Development/ShrinkRayUML.html)
 
 
