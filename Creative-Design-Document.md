@@ -17,10 +17,10 @@ This is the creative design documentation for our project. This will include:
 * Systems
 
 ## MoSCoW:
-# Must:
-> Player Movement
-> Shrink Ray
-> Growth Ray
-> Map
-> Collectables
-> Mirrors 
+### Must:
+> Player Movement\
+> Shrink Ray\
+> Growth Ray\
+> Map\
+> Collectables\
+> Mirrors\
