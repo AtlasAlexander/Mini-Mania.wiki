@@ -1,17 +1,5 @@
 # Untitled Size-Changing Game CDD
-## Contents
-This is the creative design documentation for our project. This will include:
-* Synopsis
-* Inspiration
-* MoSCoW
-* UI
-* Level Design
-* Flow
-* Mechanics
-* Concepts
-* Target Audience
-* Reference Games
-* Systems
+
 ## Synopsis
 You, the player, spawn in your lab with an unfinished growth ray just out of reach on a table. You appear to be a bit too small, almost knee height. You're armed with a shrink ray. 
  \
