@@ -21,6 +21,7 @@ This is the technical design documentation for our project. This will include:
 
 ### Shrink and Growth Ray
 ![Shrink and Growth Ray UML Diagram](file:///D:/Year%203/Commercial%20Games%20Development/ShrinkRayUML.html)
+![ShrinkRayUML](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/318e5e7a-acb9-43b4-b8f7-8581464e5603)
 
 
 
