@@ -4,7 +4,7 @@ This is the creative design documentation for our project. This will include:
 * Synopsis
 * Inspiration
 * MoSCoW
-* Ui
+* UI
 * Level Design
 * Flow
 * Mechanics
