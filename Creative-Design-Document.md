@@ -18,9 +18,9 @@ This is the creative design documentation for our project. This will include:
 
 ## MoSCoW:
 ### Must:
-> Player Movement\
-> Shrink Ray\
-> Growth Ray\
-> Map\
-> Collectables\
+> Player Movement
+> Shrink Ray
+> Growth Ray
+> Map
+> Collectables
 > Mirrors
