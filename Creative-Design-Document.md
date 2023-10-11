@@ -18,9 +18,8 @@ This is the creative design documentation for our project. This will include:
 
 ## MoSCoW:
 ### Must:
-> Player Movement
-> Shrink Ray
-> Growth Ray
-> Map
-> Collectables
-> Mirrors
+> Player Movement, Shrink Ray, Growth Ray, Map, Objective
+### Should:
+> Collectables, Mirrors, Meneus, Puzzles, UI, Win State
+### Could:
+> Visual Indications - Shaders/particles, Audio Indication - Sound Effects & Voice Lines, Lose State, Enemy AI, Additional Levels, Cutscenes, 
