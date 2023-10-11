@@ -27,7 +27,7 @@ This is the technical design documentation for our project. This will include:
 
 ### Collectables
 [Write about collectable items here - including diagrams & pseudocode]\
-(Talk about the highlighting system)
+(Talk about the highlighting system & include the unity library it comes from)
 
 ## Mirrors
 [Write about Mirror mechanics here - including diagrams & pseudocode]
