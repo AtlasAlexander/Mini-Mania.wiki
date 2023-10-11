@@ -22,7 +22,6 @@ Mirrors will be scattered around the map allowing the player to shrink themselve
 This game is very much inspired by games like Grounded & Ratchet & Clank Size Matters. Its gameplay is inspired partly by the Pickle Rick episode of Rick and Morty & Arther and the Invisibles. The concept of struggling but utilizing your new size to return yourself to normal.
 \
 Level design will emulate that of Doc's Garage from Back to the Future or Rick's Garage from Rick and Morty in aesthetics but play very much like a Portal level.
-\
 ## MoSCoW:
 ### Must:
 > Player Movement, Shrink Ray, Growth Ray, Map, Objective
