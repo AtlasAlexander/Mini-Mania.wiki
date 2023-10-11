@@ -20,12 +20,10 @@ This shrink ray will allow them to shrink certain objects and even themselves if
 \
 Mirrors will be scattered around the map allowing the player to shrink themselves & so will growth pads which will return to the size they were before shrinking. The growth ray will allow the player to grow back to "normal" size so they can activate the pressure plate by the door to leave the lab. Going through the door will lead to a big reveal...
 \
-\
 ## Inspiration
 This game is very much inspired by games like Grounded & Ratchet & Clank Size Matters. Its gameplay is inspired partly by the Pickle Rick episode of Rick and Morty & Arther and the Invisibles. The concept of struggling but utilizing your new size to return yourself to normal.
 \
 Level design will emulate that of Doc's Garage from Back to the Future or Rick's Garage from Rick and Morty in aesthetics but play very much like a Portal level.
-\
 \
 ## MoSCoW:
 ### Must:
