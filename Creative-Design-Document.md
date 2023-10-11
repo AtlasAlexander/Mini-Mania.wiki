@@ -1,5 +1,4 @@
 # Untitled Size-Changing Game CDD
-\
 ## Contents
 This is the creative design documentation for our project. This will include:
 * Synopsis
@@ -19,7 +18,6 @@ You, the player, spawn in your lab with an unfinished growth ray just out of rea
 This shrink ray will allow them to shrink certain objects and even themselves if bounced off a mirror. Use the shrink ray to shrink the chair at the table so you can jump onto it and then the table. The growth ray needs a few parts scattered around the lab to be repaired so you can grow to normal size. Explore the lab, shrink objects and solve puzzles to collect all the pieces you need to fix the ray.
  \
 Mirrors will be scattered around the map allowing the player to shrink themselves & so will growth pads which will return to the size they were before shrinking. The growth ray will allow the player to grow back to "normal" size so they can activate the pressure plate by the door to leave the lab. Going through the door will lead to a big reveal...
- \
 ## Inspiration
 This game is very much inspired by games like Grounded & Ratchet & Clank Size Matters. Its gameplay is inspired partly by the Pickle Rick episode of Rick and Morty & Arther and the Invisibles. The concept of struggling but utilizing your new size to return yourself to normal.
 \
