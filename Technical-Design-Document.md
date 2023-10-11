@@ -18,11 +18,11 @@ This is the technical design documentation for our project. This will include:
 [Write about player size change here - including diagrams & pseudocode]
 
 ## Items & Collectables
-### Shrink Ray
-[Write about the shrink ray item here - including diagrams & pseudocode]
 
-### Growth Ray
-[Write about growth ray item here - including diagrams & pseudocode]
+### Shrink and Growth Ray
+[Write about the shrink ray item here - including diagrams & pseudocode]
+![Shrink and Growth Ray UML Diagram](file:///D:/Year%203/Commercial%20Games%20Development/ShrinkRayUML.html)
+
 
 
 ### Collectables
