@@ -31,5 +31,7 @@ This is the technical design documentation for our project. This will include:
 (Talk about the highlighting system & include the unity library it comes from)
 
 ## Mirrors
-[Write about Mirror mechanics here - including diagrams & pseudocode]
+![Mirror UML Diagram](file:///D:/Year%203/Commercial%20Games%20Development/Mirror.html)
+![MirrorUML](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/441cf390-157d-4dc2-9bb2-23162b42a548)
+
 
