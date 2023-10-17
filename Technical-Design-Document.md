@@ -31,7 +31,7 @@ This is the technical design documentation for our project. This will include:
 (Talk about the highlighting system & include the unity library it comes from)
 
 ## Mirrors
-[Mirror and Shrink/Growth Ray Prototype](https://youtu.be/s0hhTySGQ3M)
+[Mirror and Shrink/Growth Ray Prototype (17/10/2023)](https://youtu.be/s0hhTySGQ3M)
 
 ![Mirror UML Diagram](file:///D:/Year%203/Commercial%20Games%20Development/Mirror.html)
 ![MirrorUML](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/441cf390-157d-4dc2-9bb2-23162b42a548)
