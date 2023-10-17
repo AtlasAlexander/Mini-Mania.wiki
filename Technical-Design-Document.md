@@ -31,7 +31,6 @@ This is the technical design documentation for our project. This will include:
 (Talk about the highlighting system & include the unity library it comes from)
 
 ## Mirrors
-Link to video demonstrating Mirror prototype as of the 17th of October 2023 - https://youtu.be/s0hhTySGQ3M 
 [Mirror and Shrink/Growth Ray Prototype](https://youtu.be/s0hhTySGQ3M)
 
 ![Mirror UML Diagram](file:///D:/Year%203/Commercial%20Games%20Development/Mirror.html)
