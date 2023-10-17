@@ -1,5 +1,5 @@
 Welcome to the Pixel-Playgroud-Repo wiki!
-# Untitle Size-Changing Game
+# Untitled Size-Changing Game
 
 This is just general information about our project (✿◠‿◠)
 
