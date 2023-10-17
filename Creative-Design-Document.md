@@ -2,7 +2,7 @@
 
 ## High Concept
 A first person, single player size changing game.
-\
+
 ## Synopsis
 You, the player, spawn in your lab with an unfinished growth ray just out of reach on a table. You appear to be a bit too small, almost knee height. You're armed with a shrink ray. 
  \
