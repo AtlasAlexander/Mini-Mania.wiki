@@ -27,7 +27,7 @@ This is the technical design documentation for our project. This will include:
 [Write about collectable items here - including diagrams & pseudocode]\
 (Talk about the highlighting system & include the unity library it comes from)
 
-### Carryable
+### Carriables
 
 ## Mirrors
 [Mirror and Shrink/Growth Ray Prototype (17/10/2023)](https://youtu.be/s0hhTySGQ3M)
