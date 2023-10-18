@@ -23,12 +23,11 @@ This is the technical design documentation for our project. This will include:
 ![Shrink and Growth Ray UML Diagram](file:///D:/Year%203/Commercial%20Games%20Development/ShrinkRayUML.html)
 ![ShrinkRayUML](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/b07a4eb3-50d9-4932-bc93-c63196c6351d)
 
-
-
-
 ### Collectables
 [Write about collectable items here - including diagrams & pseudocode]\
 (Talk about the highlighting system & include the unity library it comes from)
+
+### Carryable
 
 ## Mirrors
 [Mirror and Shrink/Growth Ray Prototype (17/10/2023)](https://youtu.be/s0hhTySGQ3M)
