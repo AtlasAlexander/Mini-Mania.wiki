@@ -10,7 +10,7 @@ This is the technical design documentation for our project. This will include:
 ## Player Movement
 [Write about the player movement here - including diagrams & pseudocode]
 
-![Player Movement Pseudocode](https://uweacuk-my.sharepoint.com/:i:/g/personal/reece2_bellchambers_live_uwe_ac_uk/ERB0U6wgPVVPip7Ok0ko1X4BwmVFdBXnlvLHqfN2v2J__A?e=wVdknQ)
+[Player Movement Pseudocode](https://uweacuk-my.sharepoint.com/:i:/g/personal/reece2_bellchambers_live_uwe_ac_uk/ERB0U6wgPVVPip7Ok0ko1X4BwmVFdBXnlvLHqfN2v2J__A?e=wVdknQ)
 
 ## Shrink/Growth Ray
 ### Items
