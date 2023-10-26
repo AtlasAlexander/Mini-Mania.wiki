@@ -10,40 +10,7 @@ This is the technical design documentation for our project. This will include:
 ## Player Movement
 [Write about the player movement here - including diagrams & pseudocode]
 
-Player remains idle due to no input.
-If player uses keyboard as input.
-	If player presses and holds the W key.
-		Input is set to -1 in Y-axis.
-		Player is now moving forward.
-		If player releases key.
-			Input is set to 0.
-			Exit.
-		Else.
-			Continue.
-	Else if player presses and holds the A key.
-		Input is set to -1 in X-axis.
-		Player is now moving left.
-		If player releases key.
-			Input is set to 0.
-			Exit.
-		Else.
-			Continue.
-	Else if player presses and holds the S key.
-		Input is set to 1 in Y-axis.
-		Player is moving backwards.
-		If player releases key.
-			Input is set to 0.
-			Exit.
-		Else.
-			Continue.
-	Else if player presses and holds the D key.
-		Input is set to 1 in X-axis
-		Player is moving right
-		If player releases key.
-			Input is set to 0.
-			Exit.
-		Else.
-			Continue. 
+![Player Movement Pseudocode](https://uweacuk-my.sharepoint.com/:i:/r/personal/reece2_bellchambers_live_uwe_ac_uk/Documents/Games%20Technology/Third%20Year/Commercial%20Games%20Development/Screenshots/PlayerMovementPseudoCode.png?csf=1&web=1&e=UDaptP)
 
 ## Shrink/Growth Ray
 ### Items
