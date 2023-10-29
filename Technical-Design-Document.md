@@ -39,4 +39,8 @@ This is the technical design documentation for our project. This will include:
 
 Fans can lift up the player and other objects to reach certain heights, but only when the player/item is small enough to lift.
 
+The player is lifted when they enter a collider above the fan. The height that the fan lifts the player/item can  be adjusted by adjusting the height on the collider. 
+
+The players gravity is turned off/on when the player enters/exits the collider.
+
 
