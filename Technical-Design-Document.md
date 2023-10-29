@@ -17,7 +17,21 @@ This is the technical design documentation for our project. This will include:
 [Write about item size change here - including diagrams & pseudocode]
 
 ### Player
-[Write about player size change here - including diagrams & pseudocode]
+The player can change their own size by shooting themselves through a mirror with the shrink/grow Ray. 
+
+Players can go bigger to:
+* Reach/see higher areas.
+* Increase weight (for certain switches and puzzles.
+* Increase strength to lift heavy objects.
+
+Players can go small to:
+* Enter small areas.
+* Decrease weight (to be lifted by fans etc.)
+* Avoid obstacles such as lasers.
+
+The player will also move quicker (for their size) when they are smaller, and move more slowly when they are bigger.
+
+
 
 ## Items & Collectables
 
