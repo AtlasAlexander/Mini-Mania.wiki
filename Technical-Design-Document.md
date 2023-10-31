@@ -52,6 +52,11 @@ Then Finally call the function into the update function to get the input every f
 
 _Figure 6: Calling the function to the update._
 
+**Player Movement UML Diagram**
+
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92160446/27692ff0-5d95-4cb6-ad89-12c17c5b2016)
+
+
 ### Unity New Input System 
 Unity’s input system is a package that is downloaded from Unity’s package manager that replaces the old input manager (or can be a hybrid of both). It provides a more flexible system that is easy to navigate and to adjust inputs if needed. The reason why the new input system was chosen over the old input manager is that it will become more industry standard, and it helps keep code much clearer in scripts.
 
