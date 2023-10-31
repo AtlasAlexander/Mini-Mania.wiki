@@ -13,16 +13,55 @@ This is the technical design documentation for our project. This will include:
 The player movement has both keyboard & mouse/controller input support and allows the player to move in all directions in a 3D space.
 The inputs are managed by Unity’s updated input system that helps to create new bindings to enhance the players movement.
 
+[Player Movement Pseudocode](https://uweacuk-my.sharepoint.com/:i:/g/personal/reece2_bellchambers_live_uwe_ac_uk/ERB0U6wgPVVPip7Ok0ko1X4BwmVFdBXnlvLHqfN2v2J__A?e=ek5iIX)
+
+### The Process
+To start with, an instance of the Input System is placed in the input manager script to allow the access of bindings that are created in the UI (Any unsaved bindings will not be recognised in the script).
+
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92160446/8058c181-f63b-4d5a-b14f-82441f6e4d03)
+
+_Figure 1: Instance of the Input System._
+
+Then set up two functions that are built in the input system that allow the enabling and disabling of input bindings in the script.
+
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92160446/9bab9a16-2e46-4637-a49e-2391918ad277)
+
+_Figure 2: Enabling and Disabling the Input System._
+
+Then set up the input function needed to create the movement. This would return a value of Vector2 as this will determine the direction the player is facing.
+
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92160446/1cbd05e7-a8a8-4a40-be7c-d5779ee2a28d)
+
+_Figure 3: The function of the movement input returning a value of Vector2._
+
+Then create an instance of the input manager into the player controller script that is being used to call the movement function.
+
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92160446/235f7c5e-58f7-4b88-a927-47b8b2728b5e)
+
+_Figure 4: Getting an instance of the Input Manager to the player controller._
+
+Then call the function that was made in the input manager script with the other logic needed.
+
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92160446/a36fca57-bf0d-4fae-8b22-285301fb0223)
+
+_Figure 5: Calling the movement input function._
+
+Then Finally call the function into the update function to get the input every frame.
+
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92160446/8bf907c2-0dce-4bfc-a39f-76fb6d8ff0cf)
+
+_Figure 6: Calling the function to the update._
+
 ### Unity New Input System 
 Unity’s input system is a package that is downloaded from Unity’s package manager that replaces the old input manager (or can be a hybrid of both). It provides a more flexible system that is easy to navigate and to adjust inputs if needed. The reason why the new input system was chosen over the old input manager is that it will become more industry standard, and it helps keep code much clearer in scripts.
 
 ![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92160446/8a1d8687-c564-4b46-9135-4fa0f4ef8e6c)
 
-_Figure 1: Using Unity's new input system UI to create bindings for the game._
+_Figure 7: Using Unity's new input system UI to create bindings for the game._
 
 * **Action Maps:** Allows to differentiate control schemes that are used in games. For example, A player control scheme will be different to how a menu control scheme is implemented.
 
-* **Actions:** These are your inputs that is bind to the control scheme and allows the choosing of what input support is needed. For example, in Figure 1 there is WASD that contains all the keyboard inputs and Left Stick for a controller that both achieve the same thing in an appropriate location.
+* **Actions:** These are your inputs that is bind to the control scheme and allows the choosing of what input support is needed. For example, in Figure 7 there is WASD that contains all the keyboard inputs and Left Stick for a controller that both achieve the same thing in an appropriate location.
 
 * **Binding Properties:** These are properties to help define the specific input binding in more detail.
 
@@ -31,9 +70,6 @@ _Figure 1: Using Unity's new input system UI to create bindings for the game._
 > * **Interactions:** Helps give the input a characteristic in the way of the player interacting with it. For example, If the player holds down the Left Stick button of the controller without releasing the player will sprint.
 
 > * **Processors:** Takes a value and return a processed result. For example, Invert will process the result of the playing moving in the opposite direction using the Left Stick of the controller.
-
-
-[Player Movement Pseudocode](https://uweacuk-my.sharepoint.com/:i:/g/personal/reece2_bellchambers_live_uwe_ac_uk/ERB0U6wgPVVPip7Ok0ko1X4BwmVFdBXnlvLHqfN2v2J__A?e=ek5iIX)
 
 ## Shrink/Growth Ray
 ### Items
