@@ -9,6 +9,12 @@ This is the technical design documentation for our project. This will include:
 
 ## Player Movement
 [Write about the player movement here - including diagrams & pseudocode]
+The player movement has both keyboard & mouse/controller input support and allows the player to move in all directions in a 3D space.
+The inputs are managed by Unity’s updated input system that helps to create new bindings to enhance the players movement.
+
+## Unity New Input System 
+Unity’s input system is a package that is downloaded from Unity’s package manager that replaces the old input manager (or can be a hybrid of both). It provides a more flexible system that is easy to navigate and to adjust inputs if needed. The reason why the new input system was chosen over the old input manager is that it will become more industry standard, and it helps keep code much clearer in scripts.
+
 
 [Player Movement Pseudocode](https://uweacuk-my.sharepoint.com/:i:/g/personal/reece2_bellchambers_live_uwe_ac_uk/ERB0U6wgPVVPip7Ok0ko1X4BwmVFdBXnlvLHqfN2v2J__A?e=ek5iIX)
 
