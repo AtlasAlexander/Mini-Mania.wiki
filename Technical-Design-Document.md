@@ -18,6 +18,8 @@ Unity’s input system is a package that is downloaded from Unity’s package ma
 
 ![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92160446/8a1d8687-c564-4b46-9135-4fa0f4ef8e6c)
 
+_Figure 1: Using Unity's new input system UI to create bindings for the game._
+
 * **Action Maps:** Allows to differentiate control schemes that are used in games. For example, A player control scheme will be different to how a menu control scheme is implemented.
 
 * **Actions:** These are your inputs that is bind to the control scheme and allows the choosing of what input support is needed. For example, in Figure 1 there is WASD that contains all the keyboard inputs and Left Stick for a controller that both achieve the same thing in an appropriate location.
