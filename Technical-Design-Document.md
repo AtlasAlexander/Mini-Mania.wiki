@@ -24,11 +24,11 @@ Unity’s input system is a package that is downloaded from Unity’s package ma
 
 * Binding Properties: These are properties to help define the specific input binding in more detail.
 
-* Binding: Gives the path of the input and the assignment of its control scheme.
+                     * Binding: Gives the path of the input and the assignment of its control scheme.
 
-* Interactions: Helps give the input a characteristic in the way of the player interacting with it. For example, If the player holds down the Left Stick button of the controller without releasing the player will sprint.
+                     * Interactions: Helps give the input a characteristic in the way of the player interacting with it. For example, If the player holds down the Left Stick button of the controller without releasing the player will sprint.
 
-* Processors: Takes a value and return a processed result. For example, Invert will process the result of the playing moving in the opposite direction using the Left Stick of the controller.
+                     * Processors: Takes a value and return a processed result. For example, Invert will process the result of the playing moving in the opposite direction using the Left Stick of the controller.
 
 
 [Player Movement Pseudocode](https://uweacuk-my.sharepoint.com/:i:/g/personal/reece2_bellchambers_live_uwe_ac_uk/ERB0U6wgPVVPip7Ok0ko1X4BwmVFdBXnlvLHqfN2v2J__A?e=ek5iIX)
