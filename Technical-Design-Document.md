@@ -11,7 +11,7 @@ This is the technical design documentation for our project. This will include:
 [Write about the player movement here - including diagrams & pseudocode]
 
 The player movement has both keyboard & mouse/controller input support and allows the player to move in all directions in a 3D space.
-The inputs are managed by Unity’s updated input system that helps to create new bindings to enhance the players movement.
+The inputs are managed by Unity’s updated input system that helps to create new bindings to enhance the players movement. The inputs are set up in its own script and the instance of the script is placed in the player controller script to call the input functions needed to move, with the use of Character Controller Component.
 
 [Player Movement Pseudocode](https://uweacuk-my.sharepoint.com/:i:/g/personal/reece2_bellchambers_live_uwe_ac_uk/ERB0U6wgPVVPip7Ok0ko1X4BwmVFdBXnlvLHqfN2v2J__A?e=ek5iIX)
 
