@@ -18,17 +18,17 @@ Unity’s input system is a package that is downloaded from Unity’s package ma
 
 ![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92160446/8a1d8687-c564-4b46-9135-4fa0f4ef8e6c)
 
-* Action Maps: Allows to differentiate control schemes that are used in games. For example, A player control scheme will be different to how a menu control scheme is implemented.
+* **Action Maps:** Allows to differentiate control schemes that are used in games. For example, A player control scheme will be different to how a menu control scheme is implemented.
 
-* Actions: These are your inputs that is bind to the control scheme and allows the choosing of what input support is needed. For example, in Figure 1 there is WASD that contains all the keyboard inputs and Left Stick for a controller that both achieve the same thing in an appropriate location.
+* **Actions:** These are your inputs that is bind to the control scheme and allows the choosing of what input support is needed. For example, in Figure 1 there is WASD that contains all the keyboard inputs and Left Stick for a controller that both achieve the same thing in an appropriate location.
 
-* Binding Properties: These are properties to help define the specific input binding in more detail.
+* **Binding Properties:** These are properties to help define the specific input binding in more detail.
 
-                     * Binding: Gives the path of the input and the assignment of its control scheme.
+> * **Binding:** Gives the path of the input and the assignment of its control scheme.
 
-                     * Interactions: Helps give the input a characteristic in the way of the player interacting with it. For example, If the player holds down the Left Stick button of the controller without releasing the player will sprint.
+> * **Interactions:** Helps give the input a characteristic in the way of the player interacting with it. For example, If the player holds down the Left Stick button of the controller without releasing the player will sprint.
 
-                     * Processors: Takes a value and return a processed result. For example, Invert will process the result of the playing moving in the opposite direction using the Left Stick of the controller.
+> * **Processors:** Takes a value and return a processed result. For example, Invert will process the result of the playing moving in the opposite direction using the Left Stick of the controller.
 
 
 [Player Movement Pseudocode](https://uweacuk-my.sharepoint.com/:i:/g/personal/reece2_bellchambers_live_uwe_ac_uk/ERB0U6wgPVVPip7Ok0ko1X4BwmVFdBXnlvLHqfN2v2J__A?e=ek5iIX)
