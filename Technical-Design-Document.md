@@ -98,7 +98,11 @@ The player will also move quicker (for their size) when they are smaller, and mo
 
 
 ## Items & Collectables
-Some items can be collected by the player, this will enable the player to upgrade their growth/shrink rays. Whether or not they can upgrade their weapons will depend on how many parts have been collected.
+Some items can be collected by the player, this will enable the player to upgrade their growth/shrink rays. Whether or not they can upgrade their weapons will depend on how many parts have been collected. Whether or not an item can be collected is simply due to the objects tag. All items with the "Material" tag are able to be collected and contribute to the number of "Materials Collected". 
+
+There is a material pickup script attached to the player with the following code: 
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/71651731/07abb342-5d72-4b71-8edd-8c5d9ebc8eb7)
+
 
 ### Shrink and Growth Ray
 ![Shrink and Growth Ray UML Diagram](file:///D:/Year%203/Commercial%20Games%20Development/ShrinkRayUML.html)
