@@ -98,6 +98,7 @@ The player will also move quicker (for their size) when they are smaller, and mo
 
 
 ## Items & Collectables
+Some items can be collected by the player, this will enable the player to upgrade their growth/shrink rays. Whether or not they can upgrade their weapons will depend on how many parts have been collected.
 
 ### Shrink and Growth Ray
 ![Shrink and Growth Ray UML Diagram](file:///D:/Year%203/Commercial%20Games%20Development/ShrinkRayUML.html)
