@@ -121,6 +121,13 @@ The player is lifted when they enter a collider above the fan. The height that t
 
 The players gravity is turned off/on when the player enters/exits the collider.
 
+## Jump Pad
+
+Jump Pads or "Trampoline" can be used to reach different heights, and the type of jump pad will depend on the size of the player.
+
+The difference from the Fan is the Jump Pad allows for a continuous jumping motion.
+
+The jump code was taken from the player controller and used in a separate script to make the player jump every time they enter the Jump Pad collider which is a component of a 3D scene object.
 
 ## Audio
 test
