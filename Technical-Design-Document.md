@@ -103,6 +103,8 @@ Some items can be collected by the player, this will enable the player to upgrad
 There is a material pickup script attached to the player with the following code: 
 ![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/71651731/07abb342-5d72-4b71-8edd-8c5d9ebc8eb7)
 
+The number of materials that need to be collected can be set by changing the "Materials Needed" variable. Once the player has collected enough materials they are able to upgrade their growth ray. This is achieved with the following code: 
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/71651731/6b3cdd17-7392-4f0c-b319-9ac3434324fd)
 
 ### Shrink and Growth Ray
 ![Shrink and Growth Ray UML Diagram](file:///D:/Year%203/Commercial%20Games%20Development/ShrinkRayUML.html)
