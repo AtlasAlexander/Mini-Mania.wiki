@@ -130,5 +130,26 @@ The difference from the Fan is the Jump Pad allows for a continuous jumping moti
 The jump code was taken from the player controller and used in a separate script to make the player jump every time they enter the Jump Pad collider which is a component of a 3D scene object.
 
 ## Audio
-test
+
+### Gameplay Sounds
+There needs to be sounds for every action in game to provide audio feedback to the player. 
+* Footsteps
+* Player shrink/grow
+* Object shrink/grow
+* Shoot shrink ray
+* Landing from jump or fall
+* Laser on/off
+* Boost from fan
+* Damage from laser
+
+### User Interface Sounds
+* Pause
+* Unpause
+* Navigate menu
+* Menu Selection
+* New Objective
+
+### Music
+
+
 
