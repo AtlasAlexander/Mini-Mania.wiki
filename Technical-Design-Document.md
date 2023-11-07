@@ -115,6 +115,7 @@ The number of materials that need to be collected can be set by changing the "Ma
 Moving the objects, used a script to check conditions, a figurative "weight" value that can compare if the player can lift an object or not - used a script over rigid body to avoid potential problems with players character controller.
 ![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92063383/bafc8932-ca8e-4e45-ab9c-fdd189720dba)
 ![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92063383/5dc1699e-55df-4170-a56c-63e967effc9b)
+
 ^Above code is attached to the moveable object, comments explain reasoning behind the methods used for carrying the objects.
 
 
