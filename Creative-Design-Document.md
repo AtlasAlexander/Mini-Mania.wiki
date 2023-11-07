@@ -30,9 +30,9 @@ Level design will emulate that of Doc's Garage from Back to the Future or Rick's
 ### Must:
 > Player Movement, Shrink Ray, Growth Ray, Map, Objective
 ### Should:
-> Collectables, Mirrors, Menus, Puzzles, UI, Win State, Weight Difference Based On Size
+> Collectables, Mirrors, Menus, Puzzles, UI, Win State, Weight Difference Based On Size, Visual Indications - Shaders/particles, Audio Indication - Sound Effects & Voice Lines
 ### Could:
-> Visual Indications - Shaders/particles, Audio Indication - Sound Effects & Voice Lines, Lose State, Enemy AI, Additional Levels, Cutscenes, Assets, Animations, Credits, Physics-Based Puzzles
+> Lose State, Enemy AI, Additional Levels, Cutscenes, Assets, Animations, Credits, Physics-Based Puzzles
 ### Wont:
 > Uncontrollable Player Size Change, Jiggle Physics, Complex Story, Multiple Levels, Combat
 ## Level 1
