@@ -158,5 +158,10 @@ There needs to be sounds for every action in game to provide audio feedback to t
 
 ### Music
 
+# Feedback
+## Audio
+## Visual
+## Physical 
+
 
 
