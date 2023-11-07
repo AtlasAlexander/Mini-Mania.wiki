@@ -9,4 +9,6 @@ You are a scientist working on a way to shrink and grow matter. One thing you ne
 Players: Singleplayer\
 Perspective: First Person\
 Theme: Size control\
-Main Mechanic: [undecided]
+Main Mechanic: Shrink/Grow Ray
+
+The macro is our focus. (The Puzzel).
