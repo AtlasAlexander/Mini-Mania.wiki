@@ -38,3 +38,11 @@ Level design will emulate that of Doc's Garage from Back to the Future or Rick's
 ## Level 1
 ![Untitled_Artwork (2)](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92103265/91acb055-4448-46b1-a876-838a71360f26)
 ![image (3)](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92103265/8c894dd7-a61c-4b96-a37c-68026d42cbbe)
+\
+## Object Properties
+1. Large Objects
+*
+*
+2. Small Objects
+*
+*
