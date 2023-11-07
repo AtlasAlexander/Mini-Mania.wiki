@@ -28,13 +28,13 @@ This game is very much inspired by games like Grounded, It Takes Two & Ratchet &
 Level design will emulate that of Doc's Garage from Back to the Future or Rick's Garage from Rick and Morty in aesthetics but play very much like a Portal level.
 ## MoSCoW:
 ### Must:
-> Player Movement, Shrink Ray, Growth Ray, Map, Objective
+> Player Movement, Shrink Ray, Growth Ray, Map, Objective, Jiggle Physics
 ### Should:
 > Collectables, Mirrors, Menus, Puzzles, UI, Win State, Weight Difference Based On Size, Visual Indications - Shaders/particles, Audio Indication - Sound Effects & Voice Lines
 ### Could:
 > Lose State, Enemy AI, Additional Levels, Cutscenes, Assets, Animations, Credits, Physics-Based Puzzles
 ### Wont:
-> Uncontrollable Player Size Change, Jiggle Physics, Complex Story, Multiple Levels, Combat
+> Uncontrollable Player Size Change,  Complex Story, Multiple Levels, Combat
 ## Level 1
 ![Untitled_Artwork (2)](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92103265/91acb055-4448-46b1-a876-838a71360f26)
 ![image (3)](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92103265/8c894dd7-a61c-4b96-a37c-68026d42cbbe)
