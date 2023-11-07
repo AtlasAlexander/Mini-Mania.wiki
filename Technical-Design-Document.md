@@ -111,6 +111,14 @@ The number of materials that need to be collected can be set by changing the "Ma
 ![Shrink and Growth Ray UML Diagram](file:///D:/Year%203/Commercial%20Games%20Development/ShrinkRayUML.html)
 ![ShrinkRayUML](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/b07a4eb3-50d9-4932-bc93-c63196c6351d)
 
+### Movable objects
+Moving the objects, used a script to check conditions, a figurative "weight" value that can compare if the player can lift an object or not - used a script over rigid body to avoid potential problems with players character controller.
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92063383/bafc8932-ca8e-4e45-ab9c-fdd189720dba)
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92063383/5dc1699e-55df-4170-a56c-63e967effc9b)
+^Above code is attached to the moveable object, comments explain reasoning behind the methods used for carrying the objects.
+
+
+
 ### Collectables
 [Write about collectable items here - including diagrams & pseudocode]\
 (Talk about the highlighting system & include the unity library it comes from)
