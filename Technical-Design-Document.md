@@ -140,6 +140,9 @@ The player is lifted when they enter a collider above the fan. The height that t
 
 The players gravity is turned off/on when the player enters/exits the collider.
 
+The Fan script lifts the player using the players character controller component, and lifts objects by adding a velocity to the rigidbody.
+
+
 ## Jump Pad
 
 Jump Pads or "Trampoline" can be used to reach different heights, and the type of jump pad will depend on the size of the player.
