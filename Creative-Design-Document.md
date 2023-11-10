@@ -37,15 +37,16 @@ Level design will emulate that of Doc's Garage from Back to the Future or Rick's
 > Uncontrollable Player Size Change,  Complex Story, Multiple Levels, Combat
 ## The Environment
 The environment is designed to look like a mad scientist old man garage like Rick or Doc as mentioned earlier.
+\
 ![Untitled_Artwork (2)](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92103265/91acb055-4448-46b1-a876-838a71360f26)
 ![image (3)](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92103265/8c894dd7-a61c-4b96-a37c-68026d42cbbe)
 ## The Levels
 The levels were designed around the puzzles. The idea is not only to test the tech but also to test the players problem solving abilities. It's very reminiscent of portal on the sense that the game is essentially put cube on button.
+\
 ![MicrosoftTeams-image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92103265/e3f15e92-389e-40d9-9df4-c17d85e41046)
 ![MicrosoftTeams-image (2)](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92103265/3cd53a76-e915-4151-9804-afe155480c51)
 ![MicrosoftTeams-image (1)](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92103265/ed45ae04-1b53-4460-a063-dfc6b37878be)
 
-\
 ## Object Properties
 1. Large Objects
 *
