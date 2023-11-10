@@ -4,9 +4,9 @@
 A first person, single player size changing game.
 
 ## Synopsis
-You, the player, spawn in your lab with an unfinished growth ray just out of reach on a table. You appear to be a bit too small, almost knee height. You're armed with a shrink ray. 
+You, the player, wake up in a set of poorly cobbled together test chambers your grandfather's lab. You've been shrunk down by your mad scientist grandad and put into these test chambers to test out his new shrink tech. You've been provided with a shrink and grow ray.
  \
-This shrink ray will allow them to shrink certain objects and even themselves if bounced off a mirror. Use the shrink ray to shrink the chair at the table so you can jump onto it and then the table. The growth ray needs a few parts scattered around the lab to be repaired so you can grow to normal size. Explore the lab, shrink objects and solve puzzles to collect all the pieces you need to fix the ray.
+The shrink ray will allow them to shrink certain objects and even themselves if bounced off a mirror. Use the shrink ray to shrink the chair at the table so you can jump onto it and then the table. The growth ray needs a few parts scattered around the lab to be repaired so you can grow to normal size. Explore the lab, shrink objects and solve puzzles to collect all the pieces you need to fix the ray.
  \
 Mirrors will be scattered around the map allowing the player to shrink themselves & so will growth pads which will return to the size they were before shrinking. The growth ray will allow the player to grow back to "normal" size so they can activate the pressure plate by the door to leave the lab. Going through the door will lead to a big reveal...
 ## Inspiration
@@ -35,9 +35,16 @@ Level design will emulate that of Doc's Garage from Back to the Future or Rick's
 > Lose State, Enemy AI, Additional Levels, Cutscenes, Assets, Animations, Credits, Physics-Based Puzzles
 ### Wont:
 > Uncontrollable Player Size Change,  Complex Story, Multiple Levels, Combat
-## Level 1
+## The Environment
+The environment is designed to look like a mad scientist old man garage like Rick or Doc as mentioned earlier.
 ![Untitled_Artwork (2)](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92103265/91acb055-4448-46b1-a876-838a71360f26)
 ![image (3)](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92103265/8c894dd7-a61c-4b96-a37c-68026d42cbbe)
+## The Levels
+The levels were designed around the puzzles. The idea is not only to test the tech but also to test the players problem solving abilities. It's very reminiscent of portal on the sense that the game is essentially put cube on button.
+![MicrosoftTeams-image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92103265/e3f15e92-389e-40d9-9df4-c17d85e41046)
+![MicrosoftTeams-image (2)](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92103265/3cd53a76-e915-4151-9804-afe155480c51)
+![MicrosoftTeams-image (1)](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92103265/ed45ae04-1b53-4460-a063-dfc6b37878be)
+
 \
 ## Object Properties
 1. Large Objects
