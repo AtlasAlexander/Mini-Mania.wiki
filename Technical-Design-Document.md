@@ -180,9 +180,13 @@ There needs to be sounds for every action in game to provide audio feedback to t
 
 # GitKraken Tutorials
 For version control in this project we are using GitHub, this allows for us to safely ensure we don't lose any work as well as effectively supporting collaboration. GitKraken is a graphical interface for git that we have decided to use to easily navigate git features.
-### How to Fast-forward your branch to main 
-
 ### How to create a branch and merge into main 
+
+
+
+### How to Fast-forward your branch to main 
+Fast-forwarding your branch is a way to gain all the updated features on the main branch without having to merge your branch into the main branch. It is essential to make sure your branch is up to date before implementing a feature on it and before merging it into the main branch, in order to help avoid merge conflicts and to ensure the version of the project you are working off of is up to date with all the implemented features needed.
+Link to tutorial on how to fast-forward your branch - https://youtu.be/Hixe_rgqXsU 
 
 
 
