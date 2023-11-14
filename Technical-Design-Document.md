@@ -79,7 +79,18 @@ _Figure 7: Using Unity's new input system UI to create bindings for the game._
 
 ## Shrink/Growth Ray
 ### Items
-[Write about item size change here - including diagrams & pseudocode]
+The size of items can be manipulated by the player through the shrink and growth ray respectively.
+
+Items size can be changed to:
+* Fit in new places
+* Increase and decrease weight for puzzles and for the player to be able to pick them up
+* Help the player reach/discover areas
+
+How it works:
+![SizeChangeSnippet1](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/954ed859-c00a-46b0-afbc-648cd7ce7e18)
+When an object that can have it's size manipulated is shot, the ChangeSize function is called and the ammo type it was shot with is passed in to determine whether the object should be shrunk or grown. Depending on what this is, ShrinkObject or GrowObject is then called.
+![SizeChangeSnippet2](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/1b7c9bfe-3806-4464-b168-de5029c2f606)
+ShrinkObject and GrowObject then check if the object's currentSize is already at the smallestSize or maxSize it can be, and if it is not then the object is either shrunk or grown.
 
 ### Player
 The player can change their own size by shooting themselves through a mirror with the shrink/grow Ray. 
