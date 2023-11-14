@@ -33,7 +33,7 @@ Level design will emulate that of Doc's Garage from Back to the Future or Rick's
 ### Should:
 > Mirrors, Menus, Puzzles, UI, Win State, Weight Difference Based On Size, granpy
 ### Could:
-> Lose State, Enemy AI, Additional Levels, Cutscenes, Assets, Animations, Credits, Physics-Based Puzzles
+> Lose State, Enemy AI, Additional Levels, Cutscenes, Assets, Animations, Credits, Physics-Based Puzzles, Auto height controller
 ### Wont:
 > Uncontrollable Player Size Change,  Complex Story, Multiple Levels, Combat, Collectables
 ## The Environment
