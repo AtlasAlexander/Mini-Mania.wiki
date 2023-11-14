@@ -15,6 +15,7 @@ This game is very much inspired by games like Grounded, It Takes Two & Ratchet &
 * The witness
 * The messenger - audio systems
 * tunic
+* Militsioner - giant police officer
 * Genesis Noir
 * Into The Breach
 * Untitled Goose Game
