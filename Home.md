@@ -11,4 +11,4 @@ Perspective: First Person\
 Theme: Size control\
 Main Mechanic: Shrink/Grow Ray
 
-The macro is our focus. (The Puzzel).
+The macro is our focus. (The Puzzle).
