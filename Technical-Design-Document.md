@@ -178,5 +178,11 @@ There needs to be sounds for every action in game to provide audio feedback to t
 ## Visual
 ## Physical 
 
+# GitKraken Tutorials
+For version control in this project we are using GitHub, this allows for us to safely ensure we don't lose any work as well as effectively supporting collaboration. GitKraken is a graphical interface for git that we have decided to use to easily navigate git features.
+### How to Fast-forward your branch to main 
+
+### How to create a branch and merge into main 
+
 
 
