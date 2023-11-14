@@ -87,9 +87,14 @@ Items size can be changed to:
 * Help the player reach/discover areas
 
 How it works:
+
+
 ![SizeChangeSnippet1](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/954ed859-c00a-46b0-afbc-648cd7ce7e18)
+
 When an object that can have it's size manipulated is shot, the ChangeSize function is called and the ammo type it was shot with is passed in to determine whether the object should be shrunk or grown. Depending on what this is, ShrinkObject or GrowObject is then called.
+
 ![SizeChangeSnippet2](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/1b7c9bfe-3806-4464-b168-de5029c2f606)
+
 ShrinkObject and GrowObject then check if the object's currentSize is already at the smallestSize or maxSize it can be, and if it is not then the object is either shrunk or grown.
 
 ### Player
