@@ -29,13 +29,13 @@ This game is very much inspired by games like Grounded, It Takes Two & Ratchet &
 Level design will emulate that of Doc's Garage from Back to the Future or Rick's Garage from Rick and Morty in aesthetics but play very much like a Portal level.
 ## MoSCoW:
 ### Must:
-> Player Movement, Shrink Ray, Growth Ray, Map, Objective, Jiggle Physics
+> Player Movement, Shrink Ray, Growth Ray, Map, Objective, Jiggle Physics, Visual Indications - Shaders/particles, Audio Indication - Sound Effects & Voice Lines
 ### Should:
-> Collectables, Mirrors, Menus, Puzzles, UI, Win State, Weight Difference Based On Size, Visual Indications - Shaders/particles, Audio Indication - Sound Effects & Voice Lines
+> Mirrors, Menus, Puzzles, UI, Win State, Weight Difference Based On Size,
 ### Could:
 > Lose State, Enemy AI, Additional Levels, Cutscenes, Assets, Animations, Credits, Physics-Based Puzzles
 ### Wont:
-> Uncontrollable Player Size Change,  Complex Story, Multiple Levels, Combat
+> Uncontrollable Player Size Change,  Complex Story, Multiple Levels, Combat, Collectables
 ## The Environment
 The environment is designed to look like a mad scientist old man garage like Rick or Doc as mentioned earlier.
 \
