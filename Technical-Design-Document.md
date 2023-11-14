@@ -182,13 +182,15 @@ There needs to be sounds for every action in game to provide audio feedback to t
 For version control in this project we are using GitHub, this allows for us to safely ensure we don't lose any work as well as effectively supporting collaboration. GitKraken is a graphical interface for git that we have decided to use to easily navigate git features.
 ### How to create a branch and merge into main 
 [How to create a branch and merge into main](https://youtu.be/3PG-5sPtQRU) <br />
-Creating separate branches is essential to ensure a smooth development process where we can ensure no work is lost. Everyone should create and work off of their own branch or a specific branch for their internal team, ensuring they are regularly fast-forwarding their branches to main in order to keep up to date, as well as regularly merging their branches into main once a feature is complete so that everyone has access to what has been made. This process of frequent merges and fast-forwarding will help ensure there are no conflicts merging to main.
+<br />
+Creating separate branches is essential to ensure a smooth development process where we can ensure no work is lost. Everyone should create and work off of their own branch or a specific branch for their internal team, ensuring they are regularly fast-forwarding their branches to main in order to keep up to date, as well as regularly merging their branches into main once a feature is complete so that everyone has access to what has been made. This process of frequent merges and fast-forwarding will help ensure there are no conflicts merging to main. <br />
 Link to tutorial on how to create a branch and merge it into main - https://youtu.be/3PG-5sPtQRU 
 
 
 ### How to Fast-forward your branch to main 
 [How to fast-forward your branch](https://youtu.be/Hixe_rgqXsU) <br />
-Fast-forwarding your branch is a way to gain all the updated features on the main branch without having to merge your branch into the main branch. It is essential to make sure your branch is up to date before implementing a feature on it and before merging it into the main branch, in order to help avoid merge conflicts and to ensure the version of the project you are working off of is up to date with all the implemented features needed.
+<br />
+Fast-forwarding your branch is a way to gain all the updated features on the main branch without having to merge your branch into the main branch. It is essential to make sure your branch is up to date before implementing a feature on it and before merging it into the main branch, in order to help avoid merge conflicts and to ensure the version of the project you are working off of is up to date with all the implemented features needed. <br />
 Link to tutorial on how to fast-forward your branch - https://youtu.be/Hixe_rgqXsU  
 
 
