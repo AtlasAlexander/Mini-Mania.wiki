@@ -113,7 +113,7 @@ Players can go small to:
 The player will also move quicker (for their size) when they are smaller, and move more slowly when they are bigger.
 
 
-##Over-Rides
+###Over-Rides
 There are 2 main reasons why we would want to forcibly override the size of objects/player in our game.
 The first applying more to the puzzles themselves, having gates that force something to become a certain size could lead to some interesting puzzles.
 The second being upon entering new rooms, for consistency with setting up new puzzles, we have discussed using the bigger size as more of a "default" size, having all of the puzzles set up for a full sized player to enter (so they can't walk under a laser at the start of the next room, potentially skipping significant sections of the game.) So having these gates for the player to walk through and reset their size would resolve the effect of one puzzle carrying into the next.
