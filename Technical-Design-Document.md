@@ -151,6 +151,10 @@ Moving the objects, used a script to check conditions, a figurative "weight" val
 
 ^Above code is attached to the moveable object, comments explain reasoning behind the methods used for carrying the objects.
 
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92063383/144700d1-078b-429e-890f-a7fc37d1fcd0)
+
+The Object MUST be LIGHTER than the player (both with stats scripts applied) in order to be picked up.
+
 
 
 ### Collectables
