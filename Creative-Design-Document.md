@@ -49,8 +49,9 @@ The levels were designed around the puzzles. The idea is not only to test the te
 ![MicrosoftTeams-image (1)](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92103265/ed45ae04-1b53-4460-a063-dfc6b37878be)
 ## The Scientist
 During your run you'll be followed by your granddad (The scientist who shrank you). This npc will act as some form of guidance, however he will belittle the player if they get things wrong or take too long.
-[insert image here]
 \
+[insert image here]
+
 ## Object Properties
 1. Large Objects
 *
