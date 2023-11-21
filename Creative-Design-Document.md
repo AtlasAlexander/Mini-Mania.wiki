@@ -50,7 +50,7 @@ The levels were designed around the puzzles. The idea is not only to test the te
 ## The Scientist
 During your run you'll be followed by your granddad (The scientist who shrank you). This npc will act as some form of guidance offering hints and support to the player. However, he will belittle the player if they get things wrong or take too long. This character will act somewhat like GladOS from Portal.
 \
-[insert image here]
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92103265/01c6821e-3fff-4459-8701-34957403ce79)
 
 ## Object Properties
 1. Large Objects
