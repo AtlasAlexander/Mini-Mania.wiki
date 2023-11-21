@@ -93,9 +93,18 @@ How it works:
 
 When an object that can have it's size manipulated is shot, the ChangeSize function is called and the ammo type it was shot with is passed in to determine whether the object should be shrunk or grown. Depending on what this is, ShrinkObject or GrowObject is then called.
 
-![SizeChangeSnippet2](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/1b7c9bfe-3806-4464-b168-de5029c2f606)
+![SizeChangeGrow](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/f2b5c13c-6ece-487d-b83b-4b4f3c0b8b5a)
 
-ShrinkObject and GrowObject then check if the object's currentSize is already at the smallestSize or maxSize it can be, and if it is not then the object is either shrunk or grown.
+![SizeChangeShrink](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/6968dd62-b908-435d-9721-eeff338c92af)
+
+ShrinkObject and GrowObject then check if the object's currentSize is already at the smallestSize or maxSize it can be, and if it is not then the object is either shrunk or grown through starting a coroutine, and the shrunk status is either set to true or false respectively.
+
+![SizeChangeLerp](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/8ff32d29-87b9-4acb-9ee0-330ca4e5c33b)
+
+There is also a function that allows for easy access to the Shrunk boolean for if another system needs to know whether the player is shrunk or not.
+
+![SizeChnageStatus](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/01578503-84c2-456e-8499-60532d40e87f)
+
 
 ### Player
 The player can change their own size by shooting themselves through a mirror with the shrink/grow Ray. 
