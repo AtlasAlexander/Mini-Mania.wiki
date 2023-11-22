@@ -186,6 +186,31 @@ The difference from the Fan is the Jump Pad allows for a continuous jumping moti
 
 The jump code was taken from the player controller and used in a separate script to make the player jump every time they enter the Jump Pad collider which is a component of a 3D scene object.
 
+## Weighing Scale
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92160446/91a16595-f9a3-49ef-bb97-3372a885bd0c)
+
+_Model of a scale in Unity._
+
+The weighing scale is used to weight/mass to solve puzzles in the levels. For example, to reach to places that is required to progress.
+
+### Hinge Joint
+The hinge joint is a component that is found in the Unity Engine that are connects together two game objects that have rigidbodies that create movements like a hinge on a door.
+Taking on the concept on the door this can be allowed to create other similar physical movements such as the weighing scale where it tilts from one side to the other based on the weight placed on the scale shown in figure A in the diagram below. Figure B points towards where the hinge joint can be placed to create the tilting for the weighing scale. 
+
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92160446/b846f1c5-334f-410b-9a65-1fd033642354)
+
+_Weighing scale diagram._
+
+### Scale Scripting Component
+The weighing Scale script is placed as components to the platform objects on either side that holds the weight. A trigger box is used to get feedback if the player is on the platform to adjust the weight of the platform to tilt in favour. This was done due to the player control we are using is a character controller that does not allow physics to be used, so the script is accomodating to put weight on the player when on the platform.
+
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92160446/43c32e3c-728f-4e67-bf02-9c8a143ffcdb)
+
+### Jittering Issue on the Scale
+If the player is having jittering issues when on the platform, adjust the Skin Width in the character controller to 0.0001 to solve this issue.
+
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92160446/021c84c5-19b6-4505-a61c-c38c0d066be9)
+
 ## Audio
 
 ### Gameplay Sounds
