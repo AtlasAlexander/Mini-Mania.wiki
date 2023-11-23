@@ -190,7 +190,12 @@ The jump code was taken from the player controller and used in a separate script
 ## Lasers
 ![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92035943/28ad5b98-ba3e-4344-9450-bc50d3438d3f)
 
-_First Laser design._
+_First Laser design using ray-cast and line renderer._
+
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92035943/ab83dd64-57c0-4dc8-8a05-1c9bf3758b22)
+
+_Second Laser Design using particle effects._
+
 
 Lasers are used to obstruct/kill the player on collision.
 
