@@ -186,6 +186,16 @@ The difference from the Fan is the Jump Pad allows for a continuous jumping moti
 
 The jump code was taken from the player controller and used in a separate script to make the player jump every time they enter the Jump Pad collider which is a component of a 3D scene object.
 
+
+## Lasers
+
+Lasers are used to obstruct/kill the player on collision.
+
+The player can shrink themselves to manoeuvre under lasers or can block the laser with objects.
+
+Lasers may also be activated via pressure plates.
+
+
 ## Weighing Scale
 ![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92160446/91a16595-f9a3-49ef-bb97-3372a885bd0c)
 
