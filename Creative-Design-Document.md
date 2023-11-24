@@ -49,7 +49,7 @@ The levels were designed around the puzzles. The idea is not only to test the te
 ![MicrosoftTeams-image (1)](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92103265/ed45ae04-1b53-4460-a063-dfc6b37878be)
 \
 ## The Music
-<u>Specific</u> Tracks kindly provided by Daniel Hazel and the band 'Plastic Circus' for use during the projects assessment window
+<u>Specific</u> Tracks kindly provided by Dan Hazel and the band 'Plastic Circus' for use during the projects assessment window
 https://linktr.ee/plasticcircus
 ![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92063383/b2832efb-d710-43be-bf90-83c9a82cb319)
 \
