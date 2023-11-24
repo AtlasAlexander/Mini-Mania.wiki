@@ -56,6 +56,33 @@ _Figure 6: Calling the function to the update._
 
 ![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92160446/27692ff0-5d95-4cb6-ad89-12c17c5b2016)
 
+### Updated Movement System
+A few changes have been made to the movement system, adding sprint, crouch and head bob functionality, in efforts to create a more realistic feel to the movement. 
+
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92034254/b98ed44a-a1f8-4d7e-9ac0-76da8448f3df)
+
+_Figure 7: Showing new functions called in update._
+
+The sprinting was done by checking if an input was pressed which would toggle a Boolean variable for if the player should be sprinting or not, which would change the value multiplied by the move value, resulting in the player moving faster. This same logic is used for if the player is crouching, resulting in the player being slower. 
+
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92034254/bb996860-38a6-47a3-baa7-47caca568403)
+
+_Figure 8: Showing new HandlMovementInput function and how isSprinting can change._
+
+The crouch function makes use of a coroutine called CrouchStand. The purpose of this coroutine was to change the perspective that the player could see from when they were crouched, instead of them just moving slower. A lot of the variables in this routine are all able to be changed in the inspector to fit what feels best for the game, considering that the player can already shrink by using the shrink ray. 
+
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92034254/ec830e4b-be62-480f-acd5-bc81c573cd04)
+
+_Figure 9: CrouchStand coroutine._
+
+It was important to change the centre of the character controller as well as the height, since if the height was just decreased when the player crouched, it would result in the character controller component just floating in the middle instead of touching the ground as it should, which would not allow the player to crouch under objects due to collisions.
+
+The head bob functionality was to create that realistic human walk, with the camera very slightly moving up and down as the player moves around. However, the amount the camera moves does change based on what action the player is doing. For example, when the player sprints the camera will move faster, whilst when they are crouched it will be almost unnoticeable. The variables used for this can be changed in the inspector to fit what feels best.
+
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92034254/423fbf88-83e9-43c9-a9c0-28a50034a032)
+
+_Figure 10: Showing the HandleHeadbob function._
+
 ***
 
 ### Unity New Input System 
