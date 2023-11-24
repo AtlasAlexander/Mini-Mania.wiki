@@ -306,6 +306,7 @@ There needs to be sounds for every action in game to provide audio feedback to t
 * New Objective
 
 ### Music
+*Specific tracks provided by Dan Hazel with the band "Plastic Circus"
 
 # Feedback
 ## Audio
