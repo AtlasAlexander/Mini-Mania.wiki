@@ -192,6 +192,8 @@ The Object MUST be LIGHTER than the player (both with stats scripts applied) in 
 [Write about collectable items here - including diagrams & pseudocode]\
 (Talk about the highlighting system & include the unity library it comes from)
 
+## Pressure Plates And Doors
+
 ## Mirrors
 [Mirror and Shrink/Growth Ray Prototype (17/10/2023)](https://youtu.be/s0hhTySGQ3M)
 
