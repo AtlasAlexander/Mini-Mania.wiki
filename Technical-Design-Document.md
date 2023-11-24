@@ -236,7 +236,8 @@ If the player is having jittering issues when on the platform, adjust the Skin W
 ## Audio
 
 ### Audio Manager
-#### Tutorial Used: https://www.youtube.com/watch?v=6OT43pvUyfY&ab_channel=Brackeys
+Tutorial Used: https://www.youtube.com/watch?v=6OT43pvUyfY&ab_channel=Brackeys
+
 To easily add and play sounds across the project there should be an Audio Manager in each scene.
 The Audio Manager uses a list of Sound objects that is modified from the inspector, a sound object is defined in this class:
 
