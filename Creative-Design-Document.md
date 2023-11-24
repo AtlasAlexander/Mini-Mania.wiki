@@ -52,7 +52,6 @@ The levels were designed around the puzzles. The idea is not only to test the te
 Tracks kindly provided by Daniel Hazel and the band 'Plastic Circus' for use during the projects assessment window
 https://linktr.ee/plasticcircus
 ![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92063383/b2832efb-d710-43be-bf90-83c9a82cb319)
-
 \
 ## The Scientist
 During your run you'll be followed by your granddad (The scientist who shrank you). This npc will act as some form of guidance offering hints and support to the player. However, he will belittle the player if they get things wrong or take too long. This character will act somewhat like GladOS from Portal.
