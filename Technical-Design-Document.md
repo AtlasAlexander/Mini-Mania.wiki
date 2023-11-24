@@ -306,9 +306,8 @@ There needs to be sounds for every action in game to provide audio feedback to t
 * New Objective
 
 ### Music
-*Specific tracks provided by Dan Hazel with the band "Plastic Circus"
-
-*Looking to create a grainy radio static to match the casual, garndpas office in garage feel
+* Specific tracks provided by Dan Hazel with the band "Plastic Circus"
+* Looking to create a grainy radio static to match the casual, garndpas office in garage feel
 
 # Feedback
 ## Audio
