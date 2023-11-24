@@ -197,12 +197,15 @@ In order to complete each level the player must find a way to open the door and 
 
 Each switch has the "SwitchController" script attached to it. Which has the following functions:
 ![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/71651731/2857a495-5af1-4f05-bca6-99a8c986ef1c)
+
 The switch has a trigger attached to it. When an object collides with this trigger, we check the weight of the object through the "stats" script. If the object meets the required weight then the linked door is accessed and the open door function is called. The revesrse happens when an object leaves the trigger. 
 
 ![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/71651731/c49d0bf4-819e-423d-8726-5f3ab7fe5954)
+
 The door is controlled through animation. When the open door function is called the animation is to open the door is run and vis-versa. 
 
 ![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/71651731/a55c5ac3-c930-4757-8ae2-d811220cca15)
+
 The door starts in the "DoorClosed" state. When called upon the open door animation is called which has a set time. When this time runs out the door enters the "OpenDoor" state. It will stay here until the "CloseDoor" state is called, which also has a set time, followed up by the "DoorClosed" state. This state machine can loop round infinitely. 
 
 ## Mirrors
