@@ -165,6 +165,10 @@ There is a material pickup script attached to the player with the following code
 The number of materials that need to be collected can be set by changing the "Materials Needed" variable. Once the player has collected enough materials they are able to upgrade their growth ray. This is achieved with the following code: 
 ![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/71651731/6b3cdd17-7392-4f0c-b319-9ac3434324fd)
 
+Items and collectables will no longer be in the game as the team felt that they did not fit our current game loop. Being able to upgrade you growth/shrink rays added an unnecessary complexity to the game. We faced issues with creating interesting level design that the player cannot cheat with the ability to upgrade your gun.
+
+Collectables may be used at a later date as another goal per level, optional collectables spread across the levels.
+
 ### Shrink and Growth Ray
 ![Shrink and Growth Ray UML Diagram](file:///D:/Year%203/Commercial%20Games%20Development/ShrinkRayUML.html)
 ![ShrinkRayUML](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/b07a4eb3-50d9-4932-bc93-c63196c6351d)
