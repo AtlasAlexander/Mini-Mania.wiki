@@ -58,10 +58,14 @@ During your run you'll be followed by your granddad (The scientist who shrank yo
 \
 ![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92103265/01c6821e-3fff-4459-8701-34957403ce79)
 
+## UI 👍 
+
 ## Object Properties
 1. Large Objects
-*
-*
+* Can't be picked up
+* Heavy (weight == 69kg)
+* Can activate buttons
 2. Small Objects
-*
-*
+* Can be picked up
+* Light (weight == 69/5)
+* Cannot activate buttons
