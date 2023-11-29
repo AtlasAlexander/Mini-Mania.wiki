@@ -59,6 +59,20 @@ During your run you'll be followed by your granddad (The scientist who shrank yo
 ![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92103265/01c6821e-3fff-4459-8701-34957403ce79)
 
 ## UI 👍 
+This is the menu and the menu UI. If you click the options button, it will go to the options menu, and you can change the volume in the options menu.
+Also, the pause menu will appear when the player presses the key "P" during the gameplay. in the pause menu, there will be a button that can go back to the main menu and options menu
+
+
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92368679/3f22882c-5bb1-4b47-9e5b-18ab1afefce2)
+
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92368679/f9f20ad8-6d33-4792-820c-3d0b2c804074)
+
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92368679/1888b266-4a5d-402a-bf15-dce3a701a674)
+
+
+
+
+
 
 ## Object Properties
 1. Large Objects
