@@ -350,4 +350,3 @@ Fast-forwarding your branch is a way to gain all the updated features on the mai
 Link to tutorial on how to fast-forward your branch - https://youtu.be/Hixe_rgqXsU  
 
 
-
