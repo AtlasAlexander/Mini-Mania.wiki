@@ -1,4 +1,4 @@
-# Untitled Size-Changing Game TDD
+# Mini Mania TDD
 
 This is the technical design documentation for our project. This will include:
 * diagrams
