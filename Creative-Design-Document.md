@@ -1,4 +1,4 @@
-# Untitled Size-Changing Game CDD
+# Mini Mania CDD
 
 ## High Concept
 A first person, single player size changing game.
