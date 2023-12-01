@@ -1,5 +1,5 @@
 Welcome to the Pixel-Playgroud-Repo wiki!
-# Biggy Smols
+# Mini Mania
 
 This is just general information about our project (✿◠‿◠)
 
