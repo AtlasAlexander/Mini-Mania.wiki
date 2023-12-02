@@ -156,6 +156,9 @@ The first applying more to the puzzles themselves, having gates that force somet
 
 The second being upon entering new rooms, for consistency with setting up new puzzles, we have discussed using the bigger size as more of a "default" size, having all of the puzzles set up for a full sized player to enter (so they can't walk under a laser at the start of the next room, potentially skipping significant sections of the game.) So having these gates for the player to walk through and reset their size would resolve the effect of one puzzle carrying into the next.
 
+### Cluster Cast
+To allow for some leniency in how accurate the player must be when shooting the grow/shrink ray, the gun actually shoots 9 SphereCasts in a cluster. This approach worked better than simply using RayCasts, SphereCasts or SphereCastAll in isolation. It allows the player to be a bit less accurate and still hit their target, and also allows the other SphereCasts to continue towards their target, even if one of them is blocked.
+
 ## Items & Collectables
 Some items can be collected by the player, this will enable the player to upgrade their growth/shrink rays. Whether or not they can upgrade their weapons will depend on how many parts have been collected. Whether or not an item can be collected is simply due to the objects tag. All items with the "Material" tag are able to be collected and contribute to the number of "Materials Collected". 
 
