@@ -14,5 +14,5 @@ Main Mechanic: Shrink/Grow Ray
 The macro is our focus. (The Puzzle).
 
 # Alpha Build Video
-https://youtu.be/CArSQT7ORY8 .\
+https://youtu.be/CArSQT7ORY8 \
 [Alpha Build Video](https://youtu.be/CArSQT7ORY8)
