@@ -341,6 +341,7 @@ When the player hits something they cannot manipulate, a default hit effect is i
 ![HitEffects](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/c6808e61-7857-4f4a-a125-eb62d29adaec) 
 ### Trajectory Line
 The trajectory line is a toggleable line renderer that can be used to show the player where their shot will go. This helps with puzzles, particularly those involving mirrors as it allows players to visually see where their shot will hit within the game world, assisting in streamlining the flow of puzzles and removing player frustration at not knowing where their shot will land. It can be toggled on and off by the player on the growth and shrink rays through the 'F' key on a keyboard, or Up on the d-pad of a controller.
+![TrajectoryLine1](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/e80628b0-2890-4029-8cb8-06ab72728579)
 ## Physical 
 [When implemented - show controller rumble code]
 
