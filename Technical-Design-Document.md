@@ -339,7 +339,7 @@ When the player shoots, a muzzle flash particle effect is played: \
 ![MuzzleFlash](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/06eed0cb-a999-4156-9000-744477269e6e) \
 When the player hits something they cannot manipulate, a default hit effect is instantiated at the hit point to show the player where their shot landed within the game world. When the player hits something they can manipulate, for example, size-changeable objects and at mirrors, a different hit effect is instantiated at the hit point to visually inform the player their shot has an in game effect. \
 ![HitEffects](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/c6808e61-7857-4f4a-a125-eb62d29adaec) 
-## Trajectory Line
+### Trajectory Line
 The trajectory line is a toggleable line renderer that can be used to show the player where their shot will go. This helps with puzzles, particularly those involving mirrors as it allows players to visually see where their shot will hit within the game world, assisting in streamlining the flow of puzzles and removing player frustration at not knowing where their shot will land. It can be toggled on and off by the player on the growth and shrink rays through the 'F' key on a keyboard, or Up on the d-pad of a controller.
 ## Physical 
 [When implemented - show controller rumble code]
