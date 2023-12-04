@@ -333,8 +333,12 @@ There needs to be sounds for every action in game to provide audio feedback to t
 * Looking to create a grainy radio static to match the casual, garndpas office in garage feel
 
 # Feedback
-## Audio
 ## Visual
+We utilise particle systems to visually show the player that they are shooting, have hit something, and for if they have hit something they can manipulate. \
+When the player shoots, a muzzle flash particle effect is played: \
+![MuzzleFlash](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/06eed0cb-a999-4156-9000-744477269e6e) \
+When the player hits something they cannot manipulate, a default hit effect is instantiated at the hit point to show the player where their shot landed within the game world. When the player hits something they can manipulate, for example, size-changeable objects and at mirrors, a different hit effect is instantiated at the hit point to visually inform the player their shot has an in game effect. \
+![HitEffects](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/c6808e61-7857-4f4a-a125-eb62d29adaec) \
 ## Physical 
 [When implemented - show controller rumble code]
 
