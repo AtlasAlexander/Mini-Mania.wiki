@@ -336,6 +336,7 @@ There needs to be sounds for every action in game to provide audio feedback to t
 ## Audio
 ## Visual
 ## Physical 
+[When implemented - show controller rumble code]
 
 # Project Version Control - GitKraken Tutorials
 For version control in this project we are using GitHub, this allows for us to safely ensure we don't lose any work as well as effectively supporting collaboration. GitKraken is a graphical interface for git that we have decided to use to easily navigate git features.
