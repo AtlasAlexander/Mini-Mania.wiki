@@ -48,6 +48,10 @@ The levels were designed around the puzzles. The idea is not only to test the te
 ![MicrosoftTeams-image (2)](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92103265/3cd53a76-e915-4151-9804-afe155480c51)
 ![MicrosoftTeams-image (1)](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92103265/ed45ae04-1b53-4460-a063-dfc6b37878be)
 \
+
+A big part of the first playtests feedback was that the difficulty curve of the puzzles was too steep along with the environment generally being cluttered, for the new levels we took more of a teaching approach, slowly introducing each new mechanic one by one and in isolation, each new puzzle building on ideas from the last.
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92063383/20e70d2e-b481-4af5-ae4e-f3c09cc29a70)
+
 ## The Music
 <u>Specific</u> Tracks kindly provided by Dan Hazel and the band 'Plastic Circus' for use during the projects assessment window
 https://linktr.ee/plasticcircus
