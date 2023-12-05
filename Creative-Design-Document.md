@@ -52,7 +52,7 @@ The levels were designed around the puzzles. The idea is not only to test the te
 A big part of the first playtests feedback was that the difficulty curve of the puzzles was too steep along with the environment generally being cluttered, for the new levels we took more of a teaching approach, slowly introducing each new mechanic one by one and in isolation, each new puzzle building on ideas from the last.
 ![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92063383/20e70d2e-b481-4af5-ae4e-f3c09cc29a70)
 
-The first level looks to teach the player how to use the grow/shrink ray along with cube interaction - level 2 introduces mirrors - level 3 tells the player about shrinking/growing themselves - level 4 build upon the ideas of level 1 and 2, almost as a reintroduction - level 5 brings the ideas of all previous levels together into one "finale" esc puzzle.
+Level 1 looks to teach the player how to use the grow/shrink ray along with cube interaction - Level 2 introduces mirrors - Level 3 tells the player about shrinking/growing themselves - Level 4 build upon the ideas of level 1 and 2, almost as a reintroduction - Level 5 brings the ideas of all previous levels together into one "finale" esc puzzle.
 
 ## The Music
 <u>Specific</u> Tracks kindly provided by Dan Hazel and the band 'Plastic Circus' for use during the projects assessment window
