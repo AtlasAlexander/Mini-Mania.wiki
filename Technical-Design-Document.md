@@ -230,14 +230,14 @@ The Fan script lifts the player using the players character controller component
 
 ## Jump Pad
 
-Jump Pads or "Trampoline" can be used to reach different heights, and the type of jump pad will depend on the size of the player.
+Jump Pads or "Trampoline" / "Jelly" can be used to reach different heights, and the type of jump pad will depend on the size of the player.
 
 The difference from the Fan is the Jump Pad allows for a continuous jumping motion.
 
 The jump code was taken from the first person controller and used in a separate script to make the player jump every time they enter the Jump Pad collider which is a component of a 3D scene object.
 
-![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92025667/b37ad1a5-3ba6-468f-9018-8c88f669064a)
 
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92025667/b37ad1a5-3ba6-468f-9018-8c88f669064a)
 
 ## Lasers
 ![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92035943/28ad5b98-ba3e-4344-9450-bc50d3438d3f)
