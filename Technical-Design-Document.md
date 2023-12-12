@@ -236,6 +236,7 @@ The difference from the Fan is the Jump Pad allows for a continuous jumping moti
 
 The jump code was taken from the first person controller and used in a separate script to make the player jump every time they enter the Jump Pad collider which is a component of a 3D scene object.
 
+To use a custom object as a jump pad: Drag it into the scene, set collider to be a trigger, add the jump pad script to the object.
 
 ![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92025667/b37ad1a5-3ba6-468f-9018-8c88f669064a)
 
