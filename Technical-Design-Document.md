@@ -234,7 +234,9 @@ Jump Pads or "Trampoline" can be used to reach different heights, and the type o
 
 The difference from the Fan is the Jump Pad allows for a continuous jumping motion.
 
-The jump code was taken from the player controller and used in a separate script to make the player jump every time they enter the Jump Pad collider which is a component of a 3D scene object.
+The jump code was taken from the first person controller and used in a separate script to make the player jump every time they enter the Jump Pad collider which is a component of a 3D scene object.
+
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92025667/b37ad1a5-3ba6-468f-9018-8c88f669064a)
 
 
 ## Lasers
