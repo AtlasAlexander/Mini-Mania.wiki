@@ -366,4 +366,7 @@ Link to tutorial on how to create a branch and merge it into main - https://yout
 Fast-forwarding your branch is a way to gain all the updated features on the main branch without having to merge your branch into the main branch. It is essential to make sure your branch is up to date before implementing a feature on it and before merging it into the main branch, in order to help avoid merge conflicts and to ensure the version of the project you are working off of is up to date with all the implemented features needed. <br />
 Link to tutorial on how to fast-forward your branch - https://youtu.be/Hixe_rgqXsU  
 
+# Weighing Scale Tutorial Level
+![TopDown WeighingScaleLevel drawio](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92160446/976edcfc-8fea-4849-bf67-2a01bc6244b3)
 
+The diagram above shows the level layout for the tutorial level of the weighing scales to teach the player on how to use the weighing scale. There are different components in the level layout that in theory should should guide the player and figure out the puzzle easily to make the player satisfied with solving the puzzle. These components include; the catwalk, weighing scales, the cubes and the pressure pad.
