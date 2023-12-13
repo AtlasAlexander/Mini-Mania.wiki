@@ -370,3 +370,11 @@ Link to tutorial on how to fast-forward your branch - https://youtu.be/Hixe_rgqX
 ![TopDown WeighingScaleLevel drawio](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92160446/976edcfc-8fea-4849-bf67-2a01bc6244b3)
 
 The diagram above shows the level layout for the tutorial level of the weighing scales to teach the player on how to use the weighing scale. There are different components in the level layout that in theory should should guide the player and figure out the puzzle easily to make the player satisfied with solving the puzzle. These components include; the catwalk, weighing scales, the cubes and the pressure pad.
+## The Catwalk
+The catwalk will be used as a different viewpoint of the level to give the player a better understaning on how the puzzle should work. A glass window will be used to see into the level and display diagrams onto the glass to explain how the weighing scale works and give hints to player on how to solve the puzzle.
+
+![DiagramsForWeighingPuzzle drawio](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92160446/072a64f3-2152-493c-bf39-0e111f5c725b)
+
+_Diagrams that can be placed in the level to guide the player and give hints._
+
+
