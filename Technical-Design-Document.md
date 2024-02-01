@@ -377,4 +377,14 @@ The catwalk will be used as a different viewpoint of the level to give the playe
 
 _Diagrams that can be placed in the level to guide the player and give hints._
 
+## Cutscenes
 
+# Dialogue
+
+A dialogue cutscene script has been created to change the main camera position and rotation to look at the character who is talking in the scene. To operate this system these are the steps:
+
+* Get the player camera original position & rotation by using the GetCameraOriginalPosition(). Do this before calling any other function.
+* Use coroutine functions to set the camera to the player or grandpa. Use a duration float variable to decide on how long the camera will be looking at the character.
+* You can reset the camera back to the original position and rotation by calling the ReturnCameraToOrigin() function when needed.
+
+# Splines
