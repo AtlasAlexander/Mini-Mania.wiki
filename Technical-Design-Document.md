@@ -381,10 +381,26 @@ _Diagrams that can be placed in the level to guide the player and give hints._
 
 ## Dialogue
 
-A dialogue cutscene script has been created to change the main camera position and rotation to look at the character who is talking in the scene. To operate this system these are the steps:
+A dialogue cutscene class has been created to change the main camera position and rotation to look at the object which it is told to in the scene. The script uses different functions for viewing the player or the other object, however, they use very similar code. These functions can be called in the dialogue script to change camera angle for whichever character is talking in the scene. 
 
-* Get the player camera original position & rotation by using the GetCameraOriginalPosition(). Do this before calling any other function.
-* Use coroutine functions to set the camera to the player or grandpa. Use a duration float variable to decide on how long the camera will be looking at the character.
-* You can reset the camera back to the original position and rotation by calling the ReturnCameraToOrigin() function when needed.
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92025667/7b460955-d381-4b29-9778-468801d169ce)
+
+A ReturnCamToOrigin() function has been implemented in order for the camera to return back to the player's original view. This is necessary as we are using the player's main camera for all of the custscenes.
+
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92025667/cdf7bf42-0f32-417e-9707-63fda16b75d5)
+
+Coroutine functions can be used in the dialogue script to set a duration of each cutscene, which allows the camera to change once the line of speech has ended. Here is an example of how it could be used:
+
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92025667/66a5c94b-2a21-48f4-b151-538c6bbfc292)
+
+In the hierarchy you must insert the DialogueCutsceneClass script into an empty game object. There are some game objects that need to be assigned in the editor before the cutscenes work. First, you must drag in the camera positions you want the camera to be at for each character. You must also set a target for the camera to look at. These are all empty game objects in the scene which can be placed to the desired location for the best cutscene.
+
+Next, you add your dialogue script into a new empty game object. Then drag the previous game object with the DialogueCutsceneClass script into the new game object script instance. This will allow the script to know which cutscene you are using, which allows for multiple cutscenes with many characters if needed.
+
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92025667/ca5c3984-07ef-41e1-a2a9-100efd4c8115)
+
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92025667/d525541a-87ea-42d6-8a0b-0fa14d3d4667)
+
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92025667/28145eaa-884c-47c5-88d2-f30bca5f2d1f)
 
 ## Splines
