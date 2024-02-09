@@ -404,3 +404,14 @@ Next, you add your dialogue script into a new empty game object. Then drag the p
 ![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92025667/5090f2d8-5e48-42b2-8476-f52243dd1d11)
 
 ## Splines
+
+A spline cutscene system has been created to give the player a view and perspective of a new room or level they have just gained access to. The spline is created using a function which calculates a cubic bezier. This is then rendered in using an editor script so you can create the spline while editing your scene (spline is not visible during runtime).
+
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92025667/6acb12a5-a91b-4aee-a002-8288d3fa8f22)
+
+Once the spline is created to the desired shape and length, a spline walker and a trigger box can be added to the scene. The spline walker is an empty game object which moves along the spline, and this is what we position our camera to (you could position any object to this and move it along the spline).
+
+Also, for the cutscene there is a gameobject variable lookAtTarget. You can set this to any object in the scene and it will look at this from the spline. This is useful so the spline object can focus on one point while moving around the room so it looks smoother, which is good when a camera is attached.
+
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92025667/a8ae60c3-bea0-480f-80a0-05f8ce5d611e)
+
