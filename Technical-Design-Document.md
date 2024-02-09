@@ -423,3 +423,8 @@ When the walker hits a progress of 0.98, the camera will move back towards the c
 
 ![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92025667/415d46fa-c197-4fea-a4cd-aebac8b3b5eb)
 
+Here is the logic for when the spline walker is active or inactive:
+
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92025667/ad0a956b-b5f6-44c2-a51a-1f81904c9714)
+
+It is mostly just setting game object activity to true or false, to stop the playing from interacting with anything while the cutscene is happening. 
