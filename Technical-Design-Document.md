@@ -415,3 +415,11 @@ Also, for the cutscene there is a gameobject variable lookAtTarget. You can set 
 
 ![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92025667/a8ae60c3-bea0-480f-80a0-05f8ce5d611e)
 
+A trigger box is used to know when the spline walker should become active. The main functionality of the cutscene is within the SplineTrigger script. When the player enters the trigger box, splinewalker.active is true. This means the progress of the walker will go from 0 gradually up to 1 and the camera moves towards the walker's position on the spline.
+
+When the walker hits a progress of 0.98, the camera will move back towards the camera position target. Having more than 1 spline in the scene at a time breaks the system. On exiting the trigger, the cutscene gameobject with all the spline functionality will be destroyed, and the next cutscene game object in the scene will be enabled.
+
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92025667/ed700b40-d32a-4ed1-bb91-eb2bcd788f41)
+
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92025667/415d46fa-c197-4fea-a4cd-aebac8b3b5eb)
+
