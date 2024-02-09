@@ -401,6 +401,6 @@ Next, you add your dialogue script into a new empty game object. Then drag the p
 
 ![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92025667/d525541a-87ea-42d6-8a0b-0fa14d3d4667)
 
-![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92025667/28145eaa-884c-47c5-88d2-f30bca5f2d1f)
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92025667/5090f2d8-5e48-42b2-8476-f52243dd1d11)
 
 ## Splines
