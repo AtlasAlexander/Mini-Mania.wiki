@@ -303,7 +303,8 @@ To add sounds to the game, add them to the GameSoundEffects folder in FMOD Studi
 
 Then, to play a sound effect from any script in the Unity project, simply use a single line: 
 ![FMOD3](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92380601/69a955fd-74ee-4b0b-8ea2-3db9a95718e7)
-If the passed in string matches with the name of a sound within the Gameplay Sounds list, the sound will be played to with the properties set within FMOD Studio.
+
+If the passed in string matches with the name of a sound within the Gameplay Sounds list, the sound will be played with the properties set within FMOD Studio.
 
 ### Gameplay Sounds
 There needs to be sounds for every action in game to provide audio feedback to the player. 
