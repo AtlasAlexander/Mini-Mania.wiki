@@ -288,45 +288,39 @@ If the player is having jittering issues when on the platform, adjust the Skin W
 
 ## Audio
 
-### Audio Manager
-Tutorial Used: https://www.youtube.com/watch?v=6OT43pvUyfY&ab_channel=Brackeys
+### FMOD Audio Manager
 
 To easily add and play sounds across the project there should be an Audio Manager in each scene.
-The Audio Manager uses a list of Sound objects that is modified from the inspector, a sound object is defined in this class:
+![FMOD](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92380601/8418a5b5-ee40-4f2b-919a-5683752d396c)
 
-![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92380601/2ae7cfbe-5fa5-43c4-ac10-671b407f7794)
+The Audio Manager uses a list of Sound objects that is modified from the inspector, these sounds are defined within FMOD Studio
+![FMOD2](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92380601/b446c94b-c27f-4048-a72c-1f3f522da080)
+This allows for far greater control over the sound in the game than if we were to use the built-in Unity sound engine.
 
-A Sound object contains all the necessary information for a sound clip to be played by an audio source in Unity.
-So sounds can be added easily with full control over their pitch and volume. 
-An audio clip can also be looped using the Audio Manager which is good for footsteps or music.
-
-![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92380601/bd8c0e85-d8dd-41c4-87c7-a028990e3bab)
-
-To play a sound from the Audio Manager simply add the sound and adjust its' settings within the inspector, then from any script use the following line of code: 
-
-![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92380601/4bf91df2-e806-4f4e-b1bc-a1f9b9e8f208)
-
-This simply finds the Audio Manger in the scene then plays the sound clip with the passed through name.
-
-The only downfall of the Audio Manager is that sounds will not be played in 3D space, for sounds that need to come from a specific location a different approach should be used.
+To add sounds to the game, add them to the GameSoundEffects folder in FMOD Studio, then add the sound to the FmodAudioManager "Gameplay Sounds" list in the inspector
+![FMOD4](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92380601/2e495787-0f03-4f7d-908e-67fe0ffad438)
 
 
+Then, to play a sound effect from any script in the Unity project, simply use a single line: 
+![FMOD3](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92380601/69a955fd-74ee-4b0b-8ea2-3db9a95718e7)
+If the passed in string matches with the name of a sound within the Gameplay Sounds list, the sound will be played to with the properties set within FMOD Studio.
 
 ### Gameplay Sounds
 There needs to be sounds for every action in game to provide audio feedback to the player. 
 * Footsteps
-* Player shrink/grow
-* Object shrink/grow
-* Shoot shrink ray
+* Player and Object shrink/grow
+* Shoot shrink/growth ray
 * Landing from jump or fall
 * Laser on/off
 * Boost from fan
 * Damage from laser
 * Changing Weapons
+* Doors opening/closing
+* Player death
+* Click button
 
 ### User Interface Sounds
-* Pause
-* Unpause
+* Pause/unpause
 * Navigate menu
 * Menu Selection
 * New Objective
@@ -334,6 +328,9 @@ There needs to be sounds for every action in game to provide audio feedback to t
 ### Music
 * Specific tracks provided by Dan Hazel with the band "Plastic Circus"
 * Looking to create a grainy radio static to match the casual, grandpa's office in garage feel
+
+### VoiceLines
+
 
 # Feedback
 ## Visual
