@@ -4,11 +4,11 @@
 A first person, single player size changing game.
 
 ## Synopsis
-You, the player, wake up in a set of poorly cobbled together test chambers your grandfather's lab. You've been shrunk down by your mad scientist grandad and put into these test chambers to test out his new shrink tech. You've been provided with a shrink and grow ray.
+You, the player, wake up in a set of poorly cobbled together test chambers your grandfather's lab. You've been shrunk down by your mad scientist grandad and put into these test chambers to test out his new shrink tech. He's been provided you with a shrink and grow ray.
  \
-The shrink ray will allow them to shrink certain objects and even themselves if bounced off a mirror. Use the shrink ray to shrink the chair at the table so you can jump onto it and then the table. 
+The shrink ray will allow the player to shrink certain objects and even themselves if bounced off a mirror. The same is true for the growth ray. 
  \
-Mirrors will be scattered around the map allowing the player to shrink and grow themselves to reach different areas.
+Mirrors will be scattered around the map allowing the player to shrink and grow themselves to reach different areas. Placing boxes on top of buttons will open doors and allow the player to progress.
 
 ## Inspiration
 This game is very much inspired by games like Grounded, It Takes Two & Ratchet & Clank Size Matters. Its gameplay is inspired partly by the Pickle Rick episode of Rick and Morty & Arther and the Invisibles.
@@ -93,13 +93,17 @@ Also, the pause menu will appear when the player presses the key "P" during the 
 ## Cut content and scrapped ideas
 
 Repairing the ray gun:
-Early in development, the idea that the ray gun would be upgraded/evolve over the course of the game was proposed. It was suggested that the player may perhaps only start with the ability to shrink objects and not grow them (or vice versa), and gain the ability after collecting parts to upgrade the gun. This was scrapped as it was deemed too complex and slightly unnecessary. The player now starts the game with the ability to shrink and grow objects, and this remains consistent throughout the entirety of the game.
+* Early in development, the idea that the ray gun would be upgraded/evolve over the course of the game was proposed. It was suggested that the player may perhaps only start with the ability to shrink objects and not grow them (or vice versa), and gain the ability after collecting parts to upgrade the gun. This was scrapped as it was deemed too complex and slightly unnecessary. The player now starts the game with the ability to shrink and grow objects, and this remains consistent throughout the entirety of the game.
 
 Trampoline:
-Another scrapped mechanic was the trampoline. This was intended to allow for puzzles in which the player must shrink or grow themselves in order to be propelled upwards the correct distance towards a goal or destination. Again, this was deemed too complex, and has largely been replaced by the fan mechanic.
+* Another scrapped mechanic was the trampoline. This was intended to allow for puzzles in which the player must shrink or grow themselves in order to be propelled upwards the correct distance towards a goal or destination. Again, this was deemed too complex, and has largely been replaced by the fan mechanic.
 
 Three sizes:
-Initial ideas included the player being able to make themselves small, normal size, and large size. This was cut as there was enough scope with just small and normal size for creating puzzles, making the ability to become larger than normal unnecessary and possibly confusing for the player. 
+* Initial ideas included the player being able to make themselves small, normal size, and large size. This was cut as there was enough scope with just small and normal size for creating puzzles, making the ability to become larger than normal unnecessary and possibly confusing for the player. 
 
+## Current plans before beta
 
+Before the beta and live playtest, 15 more levels are to be created; meaning their will be 20 in total. 5 are to be centred around the turret obstacle, and another 5 are intended to involve the laser obstacle. Lastly, the fan mechanic will feature in the remaining 5 levels. The checkpoint system is to be fully functional, and there should be the ability for the player to return back to the beginning of the game in the menu.
+
+The additional levels and checkpoint system are the top priorities, however other features should be implemented as well. These include recording most if not all the voice lines for the game, and fully implementing them in to the game. The current plan is to use FMOD in order to create events to schedule when the different voice lines are to execute.   
 
