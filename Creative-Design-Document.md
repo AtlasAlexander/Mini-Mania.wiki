@@ -6,11 +6,12 @@ A first person, single player size changing game.
 ## Synopsis
 You, the player, wake up in a set of poorly cobbled together test chambers your grandfather's lab. You've been shrunk down by your mad scientist grandad and put into these test chambers to test out his new shrink tech. You've been provided with a shrink and grow ray.
  \
-The shrink ray will allow them to shrink certain objects and even themselves if bounced off a mirror. Use the shrink ray to shrink the chair at the table so you can jump onto it and then the table. The growth ray needs a few parts scattered around the lab to be repaired so you can grow to normal size. Explore the lab, shrink objects and solve puzzles to collect all the pieces you need to fix the ray.
+The shrink ray will allow them to shrink certain objects and even themselves if bounced off a mirror. Use the shrink ray to shrink the chair at the table so you can jump onto it and then the table. 
  \
-Mirrors will be scattered around the map allowing the player to shrink themselves & so will growth pads which will return to the size they were before shrinking. The growth ray will allow the player to grow back to "normal" size so they can activate the pressure plate by the door to leave the lab. Going through the door will lead to a big reveal...
+Mirrors will be scattered around the map allowing the player to shrink and grow themselves to reach different areas.
+
 ## Inspiration
-This game is very much inspired by games like Grounded, It Takes Two & Ratchet & Clank Size Matters. Its gameplay is inspired partly by the Pickle Rick episode of Rick and Morty & Arther and the Invisibles. The concept of struggling but utilizing your new size to return yourself to normal.
+This game is very much inspired by games like Grounded, It Takes Two & Ratchet & Clank Size Matters. Its gameplay is inspired partly by the Pickle Rick episode of Rick and Morty & Arther and the Invisibles.
 ### Homework
 * The witness
 * The messenger - audio systems
@@ -29,13 +30,13 @@ This game is very much inspired by games like Grounded, It Takes Two & Ratchet &
 Level design will emulate that of Doc's Garage from Back to the Future or Rick's Garage from Rick and Morty in aesthetics but play very much like a Portal level.
 ## MoSCoW:
 ### Must:
-> Player Movement, Shrink Ray, Growth Ray, Map, Objective, Jiggle Physics, Visual Indications - Shaders/particles, Audio Indication - Sound Effects & Voice Lines, Mirrors, Menus, Puzzles, UI, Weight Difference Based On Size, Auto height controller
+> Player Movement, Shrink Ray, Growth Ray, Visual Indications - Shaders/particles, Audio Indication - Sound Effects & Voice Lines, Mirrors, UI/Menus, Puzzles, Turret obstacle/enemy, Laser obstacle, Fan mechanic, Checkpoint system
 ### Should:
->  Win State, granpy, Physics-Based Puzzles, Additional Levels, Assets, Animations,
+>  Grandfather model, Assets, Cutscenes and Additional Animations (i.e. level transitions)
 ### Could:
-> Lose State, Enemy AI, Cutscenes, Credits, 
+> Credits, Physics-Based Puzzles
 ### Wont:
-> Uncontrollable Player Size Change,  Complex Story, Multiple Levels, Combat, Collectables
+> Uncontrollable Player Size Change,  Complex Story, Combat, Collectables
 ## The Environment
 The environment is designed to look like a mad scientist old man garage like Rick or Doc as mentioned earlier.
 \
@@ -53,6 +54,7 @@ A big part of the first playtests feedback was that the difficulty curve of the 
 ![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92063383/20e70d2e-b481-4af5-ae4e-f3c09cc29a70)
 
 Level 1 looks to teach the player how to use the grow/shrink ray along with cube interaction - Level 2 introduces mirrors - Level 3 tells the player about shrinking/growing themselves - Level 4 build upon the ideas of level 1 and 2, almost as a reintroduction - Level 5 brings the ideas of all previous levels together into one "finale" esc puzzle.
+
 
 ## The Music
 <u>Specific</u> Tracks kindly provided by Dan Hazel and the band 'Plastic Circus' for use during the projects assessment window
@@ -82,10 +84,22 @@ Also, the pause menu will appear when the player presses the key "P" during the 
 
 ## Object Properties
 1. Large Objects
-* Can't be picked up
-* Heavy (weight == 69kg)
+* Can't be picked up whilst small
 * Can activate buttons
 2. Small Objects
-* Can be picked up
-* Light (weight == 69/5)
+* Can be picked up whilst small
 * Cannot activate buttons
+
+## Cut content and scrapped ideas
+
+Repairing the ray gun:
+Early in development, the idea that the ray gun would be upgraded/evolve over the course of the game was proposed. It was suggested that the player may perhaps only start with the ability to shrink objects and not grow them (or vice versa), and gain the ability after collecting parts to upgrade the gun. This was scrapped as it was deemed too complex and slightly unnecessary. The player now starts the game with the ability to shrink and grow objects, and this remains consistent throughout the entirety of the game.
+
+Trampoline:
+Another scrapped mechanic was the trampoline. This was intended to allow for puzzles in which the player must shrink or grow themselves in order to be propelled upwards the correct distance towards a goal or destination. Again, this was deemed too complex, and has largely been replaced by the fan mechanic.
+
+Three sizes:
+Initial ideas included the player being able to make themselves small, normal size, and large size. This was cut as there was enough scope with just small and normal size for creating puzzles, making the ability to become larger than normal unnecessary and possibly confusing for the player. 
+
+
+
