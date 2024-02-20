@@ -71,13 +71,13 @@ This is the menu and the menu UI. If you click the options button, it will go to
 Also, the pause menu will appear when the player presses the key "P" during the gameplay. in the pause menu, there will be a button that can go back to the main menu and options menu
 
 ## The Fans
-Upturned fans are featured in five of the available levels. They will propel the player upwards when they are shrunk, allowing them to reach higher areas.
+Upturned fans that will propel the player upwards when they are shrunk, allowing them to reach higher areas. Also propel cubes if they are shrunk and placed over them.
 
 ## The Lasers
-Lasers that will kill the player if touched.
+Lasers that will kill the player if touched. They can be blocked by cubes to allow the player to pass.
 
 ## The Turrets
-
+Stationary obstacle that tracks the player and fires projectiles at them within a certain range. Examples of puzzles involving the turret is using cubes to block the turrets projectiles and simply finding ways to deny line of sight. Stylised for medieval setting, to vary the visuals between levels
 
 ![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92368679/3f22882c-5bb1-4b47-9e5b-18ab1afefce2)
 
