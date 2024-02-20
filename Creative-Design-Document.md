@@ -71,8 +71,10 @@ This is the menu and the menu UI. If you click the options button, it will go to
 Also, the pause menu will appear when the player presses the key "P" during the gameplay. in the pause menu, there will be a button that can go back to the main menu and options menu
 
 ## The Fans
+Upturned fans are featured in five of the available levels. They will propel the player upwards when they are shrunk, allowing them to reach higher areas.
 
 ## The Lasers
+Lasers that will kill the player if touched.
 
 ## The Turrets
 
