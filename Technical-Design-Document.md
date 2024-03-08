@@ -268,6 +268,14 @@ The player can shrink themselves to manoeuvre under lasers or can block the lase
 
 Lasers may also be activated via pressure plates.
 
+## Turrets
+Similarly to the lasers, turrets are used as an obstruction to the player. The projectile nature of the turrets creates a different dynamic and challenge for players to overcome.
+
+![Turret1](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/084a86ab-76bb-4e0b-a346-ada316bb3b6e)
+
+Turrets are made up of 2 main components, the top mesh and the base mesh. These are separated within the prefab to allow the base mesh to stay stationary with a collider on to prevent objects passing through, but without disrupting the particle system attached to the top mesh. The top mesh contains a particle system shaped like a bolt, that shoots the player and resets them to the nearest checkpoint when hit. The top mesh is also separate within the prefab from the bottom mesh, as the top mesh tracks and always looks at the player, only firing the bolt particle when the player is within a certain range. 
+
+![Turret2](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/fb2ded0e-339a-4120-a51e-8efefb4141be)
 
 
 
