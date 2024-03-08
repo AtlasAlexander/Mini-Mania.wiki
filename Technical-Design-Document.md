@@ -383,12 +383,17 @@ _Diagrams that can be placed in the level to guide the player and give hints._
 ### Level 1
 The left of the image shows the initial concept sketch that was implemented in engine, and the right shows the updated concept sketch after playtesting the implementation of the original design.
 
+Level 1 was adapted to make it necessary for the player to grow the cube to teach the mechanic of growing cubes to block turrets, this was the plan in the original design but when put into practice, it was found too easy to avoid the turret without growing the cube by moving fast, even with turret shot speeds increased. Also the new design allows for the player to more clearly see the threat and have time to think about the solution to the puzzle.
+
 
 ![ML190](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/79e7acaa-dc3c-40fa-b56a-0533abb9fd32)
 
 
 ### Level 2
 The left of the image shows the initial concept sketch that was implemented in engine, and the right shows the updated concept sketch after playtesting the implementation of the original design.
+
+Level 2 was adapted to be less like a platformer and more to the core of our game, puzzles. The original design did not give the player time or space to move around to decipher what to do without being hit. It also relied too heavily on players avoiding turret shots through movement, straying away from the theme of the other levels of the game. Both of these issues are resolved within the updated version, where players can see all turrets and have time and space to move, in order to figure out the solution to the puzzle without an over reliance on movement.
+
 ![ML290](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/f70eea74-5b96-4aeb-b717-e63e4a946f43)
 
 
