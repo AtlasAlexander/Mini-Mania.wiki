@@ -132,6 +132,10 @@ There is also a function that allows for easy access to the Shrunk boolean for i
 
 ![SizeChnageStatus](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/01578503-84c2-456e-8499-60532d40e87f)
 
+### Shrink and Growth Ray with Mirror
+![Shrink and Growth Ray UML Diagram](file:///D:/Year%203/Commercial%20Games%20Development/ShrinkRayUML.html)
+![ShrinkRayUML](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/b07a4eb3-50d9-4932-bc93-c63196c6351d)
+
 
 ### Player
 The player can change their own size by shooting themselves through a mirror with the shrink/grow Ray. 
@@ -171,10 +175,6 @@ The number of materials that need to be collected can be set by changing the "Ma
 Items and collectables will no longer be in the game as the team felt that they did not fit our current game loop. Being able to upgrade you growth/shrink rays added an unnecessary complexity to the game. We faced issues with creating interesting level design that the player cannot cheat with the ability to upgrade your gun.
 
 Collectables may be used at a later date as another goal per level, optional collectables spread across the levels.
-
-### Shrink and Growth Ray
-![Shrink and Growth Ray UML Diagram](file:///D:/Year%203/Commercial%20Games%20Development/ShrinkRayUML.html)
-![ShrinkRayUML](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/b07a4eb3-50d9-4932-bc93-c63196c6351d)
 
 ### Movable objects
 ![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92063383/bafc8932-ca8e-4e45-ab9c-fdd189720dba)
