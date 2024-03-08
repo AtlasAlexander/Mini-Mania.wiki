@@ -27,40 +27,62 @@ The game is split into different levels, and each of those levels are split into
 
 ### Level 1 – Introduction
 Level 1 serves as the tutorial level that introduces the core mechanics of size changing, using mirrors, and using buttons to open doors. As the game does not have an explicit tutorial in which the player is told exactly what to do, (other than being taught the controls at the beginning) Level 1 teaches the player through simple puzzles including the core mechanics, that get progressively harder.
+
 Puzzle 1 – A very simple puzzle that teaches the player that they can change the size of cubes and use large cubes to activate buttons to open doors. Also gives the player a safe environment to test out the controls.
+
 Puzzle 2 – Introduces the player to the concept of mirrors that reflects the shrink/grow gun’s ray. The player could also experiment in this room to learn that they can shrink themselves using a mirror.
+
 Puzzle 3 – Teaches the player that they can change their own size. Also introduces the concept that sometimes the player can cube must be shrunk to fit through small spaces.
+
 Puzzle 4 – Slightly more complicated puzzle that teaches the player that some buttons have multiple associated interactions, including one that activates when the button has a large cube on it, and one that activates when it does not.
+
 Puzzle 5 – A multi-step puzzle in which the player must use all the concept that have been taught so far, such as using mirrors and buttons.
 
 ### Level 2 - Lasers
 Level 2 introduces the new obstacle, lasers. It also represents a step up in terms of the difficulty and complexity of puzzles.
+
 Puzzle 1 – A small room puzzle in which the player is first presented with a laser that they can easy move under by shrinking themselves via a mirror.
+
 Puzzle 2 – Similar to puzzle 1 but with a cube instead of a mirror. This puzzle teaches the player that the lasers can be blocked with cubes.
+
 Puzzle 3 – Multi-step puzzle that introduces lasers that can be turned off by activating a button.
+
 Puzzle 4 – A more challenging puzzle with multiple doors. Players must think carefully about which button to activate to solve the next part of the puzzle.
+
 Puzzle 5 – A difficult final puzzle in which the player must use the concepts they have learned and good timing to avoid the lasers.
 
 ### Level 3 – Turrets
 The turrets level introduces a new obstacle in the turret, and puts the player in a new environment, a shrunk down castle.
+
 Puzzle 1 – A small room puzzle in which the player is introduced to one turret and must avoid its projectiles.
+
 Puzzle 2 – A more difficult puzzle where there are multiple turrets that are shooting at the player. The player can use barrels for cover and create more cover for themselves by growing some cubes in the environment.
+
 Puzzle 3 – The player must shrink themselves to enter an underground tunnel to avoid the turrets. 
+
 Puzzle 4 – A challenging final puzzle in which the player must shoot a cube sitting on a button through two mirrors to open the door, and then use good timing to avoid all of the turrets projectiles on the way to the door.
 
 ### Level 4 – Scales
 This level focuses on the interesting physics interactions that come from puzzles involving the weighing scales.
+
 Puzzle 1 – A puzzle that introduces the scales and the fact that the player and the cubes will weigh down one side of the scales when they are in their ‘Grown’ states.
+
 Puzzles 2 – This puzzle places the scales just above lava, and so the player must continuously jump to avoid the scales sinking into it.
+
 Puzzle 3 – A more complicated puzzle in which the player must use a cube to weigh down one side of the scales in order to reach a second cube.
 
 ### Level 5 – Fans
 This level introduces fans that can lift the player and cubes, but only when they are shrunk.
+
 Puzzle 1 – A simple small room puzzle in which the player must shrink themselves to be lifted by the fan to reach the door.
+
 Puzzle 2 – This puzzle teaches the player that cubes can also be lifted by the fan when they are shrunk.
+
 Puzzle 3 – The player must navigate across a row of fans while shrinking and growing themselves to avoid lasers.
+
 Puzzle 4 -  A challenging puzzle in which the player must stand on a specific fan while ‘Grown’ in order to line up a shot at a cube. This teaches the player that they can use cubes to climb up to higher areas and that sometimes they do not want to be lifted by fans.
-Puzzle – A difficult multi-step puzzle in which the player must use fans to ascend up a very tall room. The room has a centre pillar with mirrors on it so that the player can grow and shrink themself. The rooms also has a series of puzzles with fans and lasers, meant to test the players skills and knowledge of the mechanics.
+
+Puzzle 5 – A difficult multi-step puzzle in which the player must use fans to ascend up a very tall room. The room has a centre pillar with mirrors on it so that the player can grow and shrink themself. The rooms also has a series of puzzles with fans and lasers, meant to test the players skills and knowledge of the mechanics.
 
 ## Controls
 This game has a simple control scheme that can be easily learned. The game can be controlled with either mouse and keyboard, or controller. The control scheme can also be changed in the setting menu.
