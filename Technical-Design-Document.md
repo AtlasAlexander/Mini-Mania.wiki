@@ -133,7 +133,7 @@ There is also a function that allows for easy access to the Shrunk boolean for i
 ![SizeChnageStatus](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/01578503-84c2-456e-8499-60532d40e87f)
 
 ### Shrink and Growth Ray UML Diagram - implementation planning
-![Shrink and Growth Ray UML Diagram](file:///D:/Year%203/Commercial%20Games%20Development/ShrinkRayUML.html)
+
 ![ShrinkRayUML](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/b07a4eb3-50d9-4932-bc93-c63196c6351d)
 
 
@@ -214,10 +214,11 @@ The door starts in the "DoorClosed" state. When called upon the open door animat
 ## Mirrors
 [Mirror and Shrink/Growth Ray Prototype (17/10/2023)](https://youtu.be/s0hhTySGQ3M)
 
-![Mirror UML Diagram](file:///D:/Year%203/Commercial%20Games%20Development/Mirror.html)
 ![MirrorUML](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/441cf390-157d-4dc2-9bb2-23162b42a548)
 
+
 Updated Mirror UML for reflecting shots
+
 ![MirrorUMLNew](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/32a73acd-d088-444e-a25b-b50d880e9ea1)
 
 
