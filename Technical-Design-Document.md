@@ -389,15 +389,18 @@ The left of the image shows the initial concept sketch that was implemented in e
 
 ### Level 2
 The left of the image shows the initial concept sketch that was implemented in engine, and the right shows the updated concept sketch after playtesting the implementation of the original design.
-![ML2](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/3977850e-78ab-4eb8-922b-1cba30e69943)
+![ML290](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/f70eea74-5b96-4aeb-b717-e63e4a946f43)
+
 
 ### Level 3
 The left of the image shows the initial concept sketch that was implemented in engine, and the right shows the updated concept sketch after playtesting the implementation of the original design.
-![ML3](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/065f2908-04d3-4ddd-b5c1-2d831d562c19)
+![ML390](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/b0d82d05-60ec-443a-b23f-1283039c752c)
+
 
 ### Level 4
 The left of the image shows the initial concept sketch that was implemented in engine, and the right shows the updated concept sketch after playtesting the implementation of the original design.
-![ML4](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/d9c4158e-7ebd-4844-b209-e9f5e2aff9d9)
+![ML490](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/0c6249be-fba1-42c5-b636-560f1398d8fc)
+
 
 
 # Cutscenes
