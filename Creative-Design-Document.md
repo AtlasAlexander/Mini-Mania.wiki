@@ -14,12 +14,19 @@ The core gameplay loop can be defined on a level-by-level basis. The player is d
 
 ### Mechanics
 Shrink/Grow Gun – This is the main tool at the players disposal. The player can shoot certain objects in the environment, such as cubes, to change their size. 
+
 Cubes – Cubes can have their size changed so that they can be either large or small cubes. They player can only lift large cubes when the player is large. Large cubes can also activate buttons.
+
 Buttons – Buttons can be activated to make an interaction happen, such as opening a door. Buttons are activated when a large cube is put on it or taken off it. Buttons can have multiple related interactions, such as one door that opens when a large cube is put on it, and another door that opens when there is not a large cube on it.
+
 Mirrors/Changing the players size – Mirrors can reflect the ray shot out of the shrink/grow gun. This allows the player to shoot themselves through the mirror, changing their own size. When the player is small, they can fit through smaller gaps, but they cannot lift large cubes. The mirrors also allow the player to shoot objects such as cubes that cannot shoot ordinarily due to something being in the way.
+
 Lasers – Lasers are obstacles to the player that will respawn the player at their last checkpoint if they touch it. Lasers can be blocked by cubes and can sometimes be turned on or off with buttons.
+
 Fans – Fan can lift up the player and objects such as cubes, if they are shrunk. If the player or cube are large they can walk over the fan without being lifted.
+
 Turrets – Turrets and stationary objects that shoot projectiles at the player. If the player is hit by a projectile, they are respawned at their last checkpoint. 
+
 Weighing Scales – This is a large set of ‘old-fashioned’ weighing scales that the player can walk on and put cubes on. One side of the scales will lower if heavy objects are on it, such as the player or cube when they are large. This will make the other side of the scales rise.
 
 ## Levels
@@ -89,20 +96,32 @@ This game has a simple control scheme that can be easily learned. The game can b
 
 ### Main Controls
 Move – WASD/ Left Joystick
+
 Look – Mouse Movement/ Right Joystick
+
 Jump – ‘Space’/ South Button
+
 Shoot – Left Click/ Right Trigger
+
 Zoom – Right Click/ Left Trigger
+
 Change Weapon – Middle mouse scroll/ North Button
+
 Or
+
 Equip Shrink Gun – ‘1’
+
 Equip Grow Gun – ‘2 ‘
+
 Pick up or drop item – ‘E’/ West Button
+
 Show Gun trajectory – ‘F’/ D-Pad Up
+
 Pause/Menu – ‘P’/ Start Button
 
 ### Music
 Skip Song – ‘N’/ D-Pad Left
+
 Mute – ‘B’/ D-Pad Down
 
 ## Art
