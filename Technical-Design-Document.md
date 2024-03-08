@@ -384,7 +384,8 @@ _Diagrams that can be placed in the level to guide the player and give hints._
 The left of the image shows the initial concept sketch that was implemented in engine, and the right shows the updated concept sketch after playtesting the implementation of the original design.
 
 
-![ML1](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/28af487e-bb78-49a1-9dc3-4b785492d20f)
+![ML190](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/79e7acaa-dc3c-40fa-b56a-0533abb9fd32)
+
 
 ### Level 2
 The left of the image shows the initial concept sketch that was implemented in engine, and the right shows the updated concept sketch after playtesting the implementation of the original design.
