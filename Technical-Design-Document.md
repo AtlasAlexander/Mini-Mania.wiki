@@ -398,7 +398,7 @@ The catwalk will be used as a different viewpoint of the level to give the playe
 _Diagrams that can be placed in the level to guide the player and give hints._
 
 # Medieval (Turret) Levels
-These levels take place within a medieval castle built by "Grandpa" to be a fresh visual style, matching the new dynamic gameplay provided by the turrets. 
+These levels take place within a medieval castle built by "Grandpa", designed to be visually unique and fresh in it's style, matching the new dynamic gameplay provided by the turrets, the only projectile obstacles.
 
 ### Level 1
 The left of the image shows the initial concept sketch that was implemented in engine, and the right shows the updated concept sketch after playtesting the implementation of the original design.
