@@ -133,8 +133,13 @@ There is also a function that allows for easy access to the Shrunk boolean for i
 ![SizeChnageStatus](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/01578503-84c2-456e-8499-60532d40e87f)
 
 ### Shrink and Growth Ray UML Diagram - implementation planning
+Initial implementation plan:
 
 ![ShrinkRayUML](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/b07a4eb3-50d9-4932-bc93-c63196c6351d)
+
+Updated implementation:
+
+![newRayUML](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/25c3e481-13a7-45b5-8227-b5471339f304)
 
 
 ### Player
