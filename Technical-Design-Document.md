@@ -347,7 +347,11 @@ The line renderer follows a ray cast forward from the player camera similarly to
 This is togglable to allow players to choose if they need visual aid to make the shot or not.\
 ![TrajectoryLine2](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/b8c71e21-bbf4-4f0f-bcd2-19935f84bbb7)
 ## Physical 
-[When implemented - show controller rumble code]
+Physical feedback can be added through controller rumble, imoroving the feel and adding depth to actions. Controller rumble can be added to:
+* Shooting
+* Growing and Shrinking
+* Picking up / dropping objects
+* Doors opening
 
 # Project Version Control - GitKraken Tutorials
 For version control in this project we are using GitHub, this allows for us to safely ensure we don't lose any work as well as effectively supporting collaboration. GitKraken is a graphical interface for git that we have decided to use to easily navigate git features.
