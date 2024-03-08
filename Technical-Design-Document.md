@@ -379,6 +379,20 @@ The catwalk will be used as a different viewpoint of the level to give the playe
 
 _Diagrams that can be placed in the level to guide the player and give hints._
 
+# Turret Levels
+### Level 1
+![ML1](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/28af487e-bb78-49a1-9dc3-4b785492d20f)
+
+### Level 2
+![ML2](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/3977850e-78ab-4eb8-922b-1cba30e69943)
+
+### Level 3
+![ML3](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/065f2908-04d3-4ddd-b5c1-2d831d562c19)
+
+### Level 4
+![ML4](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/d9c4158e-7ebd-4844-b209-e9f5e2aff9d9)
+
+
 # Cutscenes
 
 ## Dialogue
