@@ -8,11 +8,11 @@ The gameplay draws inspiration from Portal and Subliminal while the narrative dr
 ## Narrative 
 The player takes the role of a young boy, whose grandfather has shrunk down to use a ‘lab rat’ in his size changing experiments. With the crazy genius grandpa constantly watching, the boy must complete all of the puzzles in front of him if he is to ever to return to full size – and normal life!
 
-##Gameplay
-###Core Gameplay Loop
+## Gameplay
+### Core Gameplay Loop
 The core gameplay loop can be defined on a level-by-level basis. The player is dropped into a level and is first taught the core mechanics of that level via simple puzzles. The goal of each puzzle is to unlock and reach a door that will lead them to the next puzzle. Once the player has proved they understand the mechanics of the level by completing the initial puzzles, they will then be presented with some more challenging puzzles that fully explore the levels mechanics. Once they have completed all of them, they will be presented with a short cutscene of the grandpa picking them up and carrying them to the next level, and the gameplay loop restarts.
 
-###Mechanics
+### Mechanics
 Shrink/Grow Gun – This is the main tool at the players disposal. The player can shoot certain objects in the environment, such as cubes, to change their size. 
 Cubes – Cubes can have their size changed so that they can be either large or small cubes. They player can only lift large cubes when the player is large. Large cubes can also activate buttons.
 Buttons – Buttons can be activated to make an interaction happen, such as opening a door. Buttons are activated when a large cube is put on it or taken off it. Buttons can have multiple related interactions, such as one door that opens when a large cube is put on it, and another door that opens when there is not a large cube on it.
@@ -22,10 +22,10 @@ Fans – Fan can lift up the player and objects such as cubes, if they are shrun
 Turrets – Turrets and stationary objects that shoot projectiles at the player. If the player is hit by a projectile, they are respawned at their last checkpoint. 
 Weighing Scales – This is a large set of ‘old-fashioned’ weighing scales that the player can walk on and put cubes on. One side of the scales will lower if heavy objects are on it, such as the player or cube when they are large. This will make the other side of the scales rise.
 
-##Levels
+## Levels
 The game is split into different levels, and each of those levels are split into separate puzzles. The order of the levels is still being decided.
 
-###Level 1 – Introduction
+### Level 1 – Introduction
 Level 1 serves as the tutorial level that introduces the core mechanics of size changing, using mirrors, and using buttons to open doors. As the game does not have an explicit tutorial in which the player is told exactly what to do, (other than being taught the controls at the beginning) Level 1 teaches the player through simple puzzles including the core mechanics, that get progressively harder.
 Puzzle 1 – A very simple puzzle that teaches the player that they can change the size of cubes and use large cubes to activate buttons to open doors. Also gives the player a safe environment to test out the controls.
 Puzzle 2 – Introduces the player to the concept of mirrors that reflects the shrink/grow gun’s ray. The player could also experiment in this room to learn that they can shrink themselves using a mirror.
@@ -33,7 +33,7 @@ Puzzle 3 – Teaches the player that they can change their own size. Also introd
 Puzzle 4 – Slightly more complicated puzzle that teaches the player that some buttons have multiple associated interactions, including one that activates when the button has a large cube on it, and one that activates when it does not.
 Puzzle 5 – A multi-step puzzle in which the player must use all the concept that have been taught so far, such as using mirrors and buttons.
 
-###Level 2 - Lasers
+### Level 2 - Lasers
 Level 2 introduces the new obstacle, lasers. It also represents a step up in terms of the difficulty and complexity of puzzles.
 Puzzle 1 – A small room puzzle in which the player is first presented with a laser that they can easy move under by shrinking themselves via a mirror.
 Puzzle 2 – Similar to puzzle 1 but with a cube instead of a mirror. This puzzle teaches the player that the lasers can be blocked with cubes.
@@ -41,20 +41,20 @@ Puzzle 3 – Multi-step puzzle that introduces lasers that can be turned off by 
 Puzzle 4 – A more challenging puzzle with multiple doors. Players must think carefully about which button to activate to solve the next part of the puzzle.
 Puzzle 5 – A difficult final puzzle in which the player must use the concepts they have learned and good timing to avoid the lasers.
 
-###Level 3 – Turrets
+### Level 3 – Turrets
 The turrets level introduces a new obstacle in the turret, and puts the player in a new environment, a shrunk down castle.
 Puzzle 1 – A small room puzzle in which the player is introduced to one turret and must avoid its projectiles.
 Puzzle 2 – A more difficult puzzle where there are multiple turrets that are shooting at the player. The player can use barrels for cover and create more cover for themselves by growing some cubes in the environment.
 Puzzle 3 – The player must shrink themselves to enter an underground tunnel to avoid the turrets. 
 Puzzle 4 – A challenging final puzzle in which the player must shoot a cube sitting on a button through two mirrors to open the door, and then use good timing to avoid all of the turrets projectiles on the way to the door.
 
-###Level 4 – Scales
+### Level 4 – Scales
 This level focuses on the interesting physics interactions that come from puzzles involving the weighing scales.
 Puzzle 1 – A puzzle that introduces the scales and the fact that the player and the cubes will weigh down one side of the scales when they are in their ‘Grown’ states.
 Puzzles 2 – This puzzle places the scales just above lava, and so the player must continuously jump to avoid the scales sinking into it.
 Puzzle 3 – A more complicated puzzle in which the player must use a cube to weigh down one side of the scales in order to reach a second cube.
 
-###Level 5 – Fans
+### Level 5 – Fans
 This level introduces fans that can lift the player and cubes, but only when they are shrunk.
 Puzzle 1 – A simple small room puzzle in which the player must shrink themselves to be lifted by the fan to reach the door.
 Puzzle 2 – This puzzle teaches the player that cubes can also be lifted by the fan when they are shrunk.
@@ -62,10 +62,10 @@ Puzzle 3 – The player must navigate across a row of fans while shrinking and g
 Puzzle 4 -  A challenging puzzle in which the player must stand on a specific fan while ‘Grown’ in order to line up a shot at a cube. This teaches the player that they can use cubes to climb up to higher areas and that sometimes they do not want to be lifted by fans.
 Puzzle – A difficult multi-step puzzle in which the player must use fans to ascend up a very tall room. The room has a centre pillar with mirrors on it so that the player can grow and shrink themself. The rooms also has a series of puzzles with fans and lasers, meant to test the players skills and knowledge of the mechanics.
 
-##Controls
+## Controls
 This game has a simple control scheme that can be easily learned. The game can be controlled with either mouse and keyboard, or controller. The control scheme can also be changed in the setting menu.
 
-###Main Controls
+### Main Controls
 Move – WASD/ Left Joystick
 Look – Mouse Movement/ Right Joystick
 Jump – ‘Space’/ South Button
@@ -79,21 +79,21 @@ Pick up or drop item – ‘E’/ West Button
 Show Gun trajectory – ‘F’/ D-Pad Up
 Pause/Menu – ‘P’/ Start Button
 
-###Music
+### Music
 Skip Song – ‘N’/ D-Pad Left
 Mute – ‘B’/ D-Pad Down
 
-##Art
+## Art
 The environmental art throughout the game was chosen to reflect the narrative, the grandpa has hastily put together a small ‘rat maze’ of puzzles to test the player, using whatever materials he could find. The artwork is a mix of homemade sci-fi with 80’s style, similar to ‘Honey, I Shrunk the Kids’.
 
 Some oversized (compared to the player) objects can be seen in the environment to give the player a sense of scale. Also, the grandpa can almost constantly be seen watching the player, to remind them of their scale and of the narrative. Each level is also situated in a much larger room, reminding the player that they have been shrunk.
 Simple low poly assets were used with mostly neutral colours, so that they do not distract the player from the important things in the environment such as cubes and buttons. 
 
-##Audio
+## Audio
 (We need something written here about the audio: why we chose the sound effects, how it relates to the rest of the game, what is informs the player, music choice etc.)
 
-##UI
+## UI
 (We need something written here about the UI. Since we have quite minimal UI, mainly just write about the pause menu, setting menu, and opening start menu.)
 
-##Cutscenes
+## Cutscenes
 After each level, a cutscene plays in which the grandpa picks up the player and carries them to the next level. This serves as a reward for completing the level and a narrative explanation of how they arrive at the next level. The cutscene also reminds the player of the narrative and their scale compared to the grandpa and the world.
