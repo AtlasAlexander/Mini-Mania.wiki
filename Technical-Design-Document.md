@@ -217,6 +217,10 @@ The door starts in the "DoorClosed" state. When called upon the open door animat
 ![Mirror UML Diagram](file:///D:/Year%203/Commercial%20Games%20Development/Mirror.html)
 ![MirrorUML](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/441cf390-157d-4dc2-9bb2-23162b42a548)
 
+Updated Mirror UML for reflecting shots
+![MirrorUMLNew](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/32a73acd-d088-444e-a25b-b50d880e9ea1)
+
+
 ## Fans
 
 Fans can lift up the player and other objects to reach certain heights, but only when the player/item is small enough to lift.
