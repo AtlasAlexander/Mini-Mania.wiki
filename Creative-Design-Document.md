@@ -1,11 +1,11 @@
-#Creative Design Document – Mini Mania
+# Creative Design Document – Mini Mania
 
 Mini mania is a first-person puzzle game in which the player must solve puzzles using their shrink/grow gun to the change of things, including themself via mirrors.
 The game is being developed for PC and PlayStation 5 and is aimed primarily at teenagers and young adults but is generally suitable for all ages.
 The intended player experience is a slow and methodical puzzle game in which the player feels satisfaction from completing puzzles and is amused by the light-hearted and funny narrative. 
 The gameplay draws inspiration from Portal and Subliminal while the narrative draws inspiration from Rick and Morty, and Honey, I Shrunk the Kids.
 
-##Narrative 
+## Narrative 
 The player takes the role of a young boy, whose grandfather has shrunk down to use a ‘lab rat’ in his size changing experiments. With the crazy genius grandpa constantly watching, the boy must complete all of the puzzles in front of him if he is to ever to return to full size – and normal life!
 
 ##Gameplay
