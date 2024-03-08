@@ -399,11 +399,19 @@ Level 2 was adapted to be less like a platformer and more to the core of our gam
 
 ### Level 3
 The left of the image shows the initial concept sketch that was implemented in engine, and the right shows the updated concept sketch after playtesting the implementation of the original design.
+
+Level 3 was adapted to have greater depth, rather than using the mirror to shrink themselves and grow a cube to go through a gutter along the side, avoiding turrets, complexity has been increased for a more engaging level and to further explore the possibilities of being small. The player has to shrink themselves in a mirror to enter a gutter, the ending of the gutter is now blocked with mini turrets meaning that the player must turn left into a tunnel in which they will encounter another mini turret where they have to grow a cube to block it. Players will go under the big turrets above while in the tunnel and come out behind them to complete the level.
+
 ![ML390](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/b0d82d05-60ec-443a-b23f-1283039c752c)
 
 
 ### Level 4
 The left of the image shows the initial concept sketch that was implemented in engine, and the right shows the updated concept sketch after playtesting the implementation of the original design.
+
+Level 4 was updated for the implementation in engine to accommodate for the mirror implementation. Having 1 mirror on a wall did not produce the correct angle to grow the cube that is on top of the opposite wall, creating the idea of adding multiple mirrors for the shots to bounce between before hitting and growing the cube needed to open the portcullis door. For this implementation to work, the mirrors had to be located where the updated sketch indicates.
+
+The medieval turret levels are designed to be visually distinctive to freshen up gameplay while still fitting with the overall theme as "grandpa" can theoretically make any environment within his room, because of this, the gameplay of the level was deigned to feel unique like the setting. This is done through moving castle walls, small walls move between visually telegraphed positions with turrets at the end firing. This was updated to include more walls and turrets from the original concept sketch. These walls move slowly, allowing for the player to use them for cover from the turrets without relying too heavily on movement, and with a heavier focus on which walls to follow at the correct timing to solve the puzzle. barrels' are placed at points for safe spaces, allowing players to calculate their next path, removing the need for constant movement. Playtesting also saw the addition of barrels' to protect the player while preforming the mirror shot needed to open the portcullis door.
+
 ![ML490](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/0c6249be-fba1-42c5-b636-560f1398d8fc)
 
 
