@@ -269,7 +269,7 @@ The player can shrink themselves to manoeuvre under lasers or can block the lase
 Lasers may also be activated via pressure plates.
 
 ## Turrets
-Similarly to the lasers, turrets are used as an obstruction to the player. The projectile nature of the turrets creates a different dynamic and challenge for players to overcome.
+Similarly to the lasers, turrets are used as an obstruction to the player. The projectile nature of the turrets creates a different dynamic and challenge for players to overcome. Turrets are stylised to fit a medieval aesthetic for medieval style levels to be build around them, for a fresh visual approach. 
 
 ![Turret1](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/084a86ab-76bb-4e0b-a346-ada316bb3b6e)
 
@@ -397,7 +397,9 @@ The catwalk will be used as a different viewpoint of the level to give the playe
 
 _Diagrams that can be placed in the level to guide the player and give hints._
 
-# Turret Levels
+# Medieval (Turret) Levels
+These levels take place within a medieval castle built by "Grandpa" to be a fresh visual style, matching the new dynamic gameplay provided by the turrets. 
+
 ### Level 1
 The left of the image shows the initial concept sketch that was implemented in engine, and the right shows the updated concept sketch after playtesting the implementation of the original design.
 
@@ -428,7 +430,7 @@ The left of the image shows the initial concept sketch that was implemented in e
 
 Level 4 was updated for the implementation in engine to accommodate for the mirror implementation. Having 1 mirror on a wall did not produce the correct angle to grow the cube that is on top of the opposite wall, creating the idea of adding multiple mirrors for the shots to bounce between before hitting and growing the cube needed to open the portcullis door. For this implementation to work, the mirrors had to be located where the updated sketch indicates.
 
-The medieval turret levels are designed to be visually distinctive to freshen up gameplay while still fitting with the overall theme as "grandpa" can theoretically make any environment within his room, because of this, the gameplay of the level was deigned to feel unique, like the setting. This is done through moving castle walls, small walls move between visually telegraphed positions with turrets at the end firing. This was updated to include more walls and turrets from the original concept sketch. These walls move slowly, allowing for the player to use them for cover from the turrets without relying too heavily on movement, and with a heavier focus on which walls to follow at the correct timing to solve the puzzle. barrels' are placed at points for safe spaces, allowing players to calculate their next path, removing the need for constant movement. Playtesting also saw the addition of barrels' to protect the player while preforming the mirror shot needed to open the portcullis door.
+The medieval turret levels are designed to be visually distinctive to freshen up gameplay while still fitting with the overall theme as "Grandpa" can theoretically make any environment within his room, because of this, the gameplay of the level was deigned to feel unique, like the setting. this is not only done through the turrets being the only projectile obstacles, but also through moving castle walls, small walls move between visually telegraphed positions with turrets at the end firing. This was updated to include more walls and turrets from the original concept sketch. These walls move slowly, allowing for the player to use them for cover from the turrets without relying too heavily on movement, and with a heavier focus on which walls to follow at the correct timing to solve the puzzle. barrels' are placed at points for safe spaces, allowing players to calculate their next path, removing the need for constant movement. Playtesting also saw the addition of barrels' to protect the player while preforming the mirror shot needed to open the portcullis door.
 
 ![ML490](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/0c6249be-fba1-42c5-b636-560f1398d8fc)
 
