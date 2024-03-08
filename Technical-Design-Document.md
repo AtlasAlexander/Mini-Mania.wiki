@@ -139,7 +139,7 @@ Initial implementation plan:
 
 Updated implementation:
 
-![newRayUML](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/25c3e481-13a7-45b5-8227-b5471339f304)
+![RayNewUML](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/bbc3b351-8fc0-4cf4-8172-f5f1cbc98e9d)
 
 
 ### Player
