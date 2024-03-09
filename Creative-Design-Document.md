@@ -23,6 +23,9 @@ Shrink/Grow Gun – This is the main tool at the players disposal. The player ca
 
 Cubes – Cubes can have their size changed so that they can be either large or small cubes. They player can only lift large cubes when the player is large. Large cubes can also activate buttons.
 
+<img width="242" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/abe4b183-8270-4eed-b34a-5ca13fa197b8">
+
+
 Buttons – Buttons can be activated to make an interaction happen, such as opening a door. Buttons are activated when a large cube is put on it or taken off it. Buttons can have multiple related interactions, such as one door that opens when a large cube is put on it, and another door that opens when there is not a large cube on it.
 
 Mirrors/Changing the players size – Mirrors can reflect the ray shot out of the shrink/grow gun. This allows the player to shoot themselves through the mirror, changing their own size. When the player is small, they can fit through smaller gaps, but they cannot lift large cubes. The mirrors also allow the player to shoot objects such as cubes that cannot shoot ordinarily due to something being in the way.
