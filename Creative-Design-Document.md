@@ -38,6 +38,9 @@ Mirrors/Changing the players size – Mirrors can reflect the ray shot out of th
 
 Lasers – Lasers are obstacles to the player that will respawn the player at their last checkpoint if they touch it. Lasers can be blocked by cubes and can sometimes be turned on or off with buttons.
 
+<img width="408" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/d00d6018-b159-4175-89a7-4d4e84ef83d0">
+
+
 Fans – Fan can lift up the player and objects such as cubes, if they are shrunk. If the player or cube are large they can walk over the fan without being lifted.
 
 Turrets – Turrets and stationary objects that shoot projectiles at the player. If the player is hit by a projectile, they are respawned at their last checkpoint. 
@@ -65,13 +68,28 @@ Level 2 introduces the new obstacle, lasers. It also represents a step up in ter
 
 Puzzle 1 – A small room puzzle in which the player is first presented with a laser that they can easy move under by shrinking themselves via a mirror.
 
+<img width="511" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/f2a31595-38a4-4801-a2c1-11a18a5db64a">
+
+
 Puzzle 2 – Similar to puzzle 1 but with a cube instead of a mirror. This puzzle teaches the player that the lasers can be blocked with cubes.
+
+<img width="513" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/aafb8235-4565-425d-b650-15d9a140c7b1">
+
 
 Puzzle 3 – Multi-step puzzle that introduces lasers that can be turned off by activating a button.
 
+<img width="510" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/28e638ba-d320-4ac5-93c7-6af1e239ec7a">
+
+
 Puzzle 4 – A more challenging puzzle with multiple doors. Players must think carefully about which button to activate to solve the next part of the puzzle.
 
+<img width="517" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/7228d5ce-3999-4e8d-8094-1af7aa297228">
+
+
 Puzzle 5 – A difficult final puzzle in which the player must use the concepts they have learned and good timing to avoid the lasers.
+
+<img width="507" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/d70e1cd4-98b9-4571-9d41-3efd3b77a969">
+
 
 ### Level 3 – Turrets
 The turrets level introduces a new obstacle in the turret, and puts the player in a new environment, a shrunk down castle.
