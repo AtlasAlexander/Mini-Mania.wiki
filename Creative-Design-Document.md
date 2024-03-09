@@ -207,6 +207,8 @@ Simple low poly assets were used with mostly neutral colours, so that they do no
 
 <img width="426" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/1f823bb8-a763-4769-bd11-bd4a51d95a92">
 
+As the player progresses through the levels, the design of the environments gets more chaotic and random, showing the grandpas ever increasing craziness.
+
 <img width="577" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/4465a845-a53d-45b5-a7f4-2a5b016df51b">
 
 
