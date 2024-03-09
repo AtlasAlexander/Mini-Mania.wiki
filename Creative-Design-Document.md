@@ -59,13 +59,23 @@ Level 1 serves as the tutorial level that introduces the core mechanics of size 
 
 Puzzle 1 – A very simple puzzle that teaches the player that they can change the size of cubes and use large cubes to activate buttons to open doors. Also gives the player a safe environment to test out the controls.
 
+<img width="631" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/099df3c0-d86b-40c9-940e-15cac14fc6c9">
+
 Puzzle 2 – Introduces the player to the concept of mirrors that reflects the shrink/grow gun’s ray. The player could also experiment in this room to learn that they can shrink themselves using a mirror.
+
+<img width="634" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/08e1e2ae-08b2-4535-b480-7f61b618d744">
 
 Puzzle 3 – Teaches the player that they can change their own size. Also introduces the concept that sometimes the player can cube must be shrunk to fit through small spaces.
 
+<img width="632" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/3b3302d2-6777-49b0-bbb9-7fc9e1bf659c">
+
 Puzzle 4 – Slightly more complicated puzzle that teaches the player that some buttons have multiple associated interactions, including one that activates when the button has a large cube on it, and one that activates when it does not.
 
+<img width="633" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/d01c8d3f-a880-4d94-be7b-e25c97f38d03">
+
 Puzzle 5 – A multi-step puzzle in which the player must use all the concept that have been taught so far, such as using mirrors and buttons.
+
+<img width="630" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/31e0474b-2ca9-484d-9dba-6d817aae10d5">
 
 ### Level 2 - Lasers
 Level 2 introduces the new obstacle, lasers. It also represents a step up in terms of the difficulty and complexity of puzzles.
@@ -178,8 +188,12 @@ Mute – ‘B’/ D-Pad Down
 ## Art
 The environmental art throughout the game was chosen to reflect the narrative, the grandpa has hastily put together a small ‘rat maze’ of puzzles to test the player, using whatever materials he could find. The artwork is a mix of homemade sci-fi with 80’s style, similar to ‘Honey, I Shrunk the Kids’.
 
+<img width="301" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/7b701f4a-20ce-4caa-a0a8-7f583db1c27b">
+
 Some oversized (compared to the player) objects can be seen in the environment to give the player a sense of scale. Also, the grandpa can almost constantly be seen watching the player, to remind them of their scale and of the narrative. Each level is also situated in a much larger room, reminding the player that they have been shrunk.
 Simple low poly assets were used with mostly neutral colours, so that they do not distract the player from the important things in the environment such as cubes and buttons. 
+
+<img width="439" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/9cced9ca-9fb0-4771-853e-ee3e0ab690b3">
 
 ## Audio
 (We need something written here about the audio: why we chose the sound effects, how it relates to the rest of the game, what is informs the player, music choice etc.)
@@ -189,3 +203,6 @@ Simple low poly assets were used with mostly neutral colours, so that they do no
 
 ## Cutscenes
 After each level, a cutscene plays in which the grandpa picks up the player and carries them to the next level. This serves as a reward for completing the level and a narrative explanation of how they arrive at the next level. The cutscene also reminds the player of the narrative and their scale compared to the grandpa and the world.
+
+<img width="629" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/bb741579-19d4-4c04-8347-f22f24d4814c">
+
