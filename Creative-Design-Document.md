@@ -33,6 +33,9 @@ Buttons – Buttons can be activated to make an interaction happen, such as open
 
 Mirrors/Changing the players size – Mirrors can reflect the ray shot out of the shrink/grow gun. This allows the player to shoot themselves through the mirror, changing their own size. When the player is small, they can fit through smaller gaps, but they cannot lift large cubes. The mirrors also allow the player to shoot objects such as cubes that cannot shoot ordinarily due to something being in the way.
 
+<img width="332" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/2e831c8e-ca22-4840-885f-0203391ebb3b">
+
+
 Lasers – Lasers are obstacles to the player that will respawn the player at their last checkpoint if they touch it. Lasers can be blocked by cubes and can sometimes be turned on or off with buttons.
 
 Fans – Fan can lift up the player and objects such as cubes, if they are shrunk. If the player or cube are large they can walk over the fan without being lifted.
