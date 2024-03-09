@@ -49,6 +49,8 @@ Turrets – Turrets and stationary objects that shoot projectiles at the player.
 
 Weighing Scales – This is a large set of ‘old-fashioned’ weighing scales that the player can walk on and put cubes on. One side of the scales will lower if heavy objects are on it, such as the player or cube when they are large. This will make the other side of the scales rise.
 
+<img width="380" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/b54a550d-ed97-4a2b-b687-5569fbbc4243">
+
 ## Levels
 The game is split into different levels, and each of those levels are split into separate puzzles. The order of the levels is still being decided.
 
@@ -117,9 +119,15 @@ This level focuses on the interesting physics interactions that come from puzzle
 
 Puzzle 1 – A puzzle that introduces the scales and the fact that the player and the cubes will weigh down one side of the scales when they are in their ‘Grown’ states.
 
+<img width="512" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/c719570f-bb52-4035-9a43-88bf4e3ce1b3">
+
 Puzzles 2 – This puzzle places the scales just above lava, and so the player must continuously jump to avoid the scales sinking into it.
 
+<img width="515" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/89a6087b-9723-4510-9f6c-63912af41dcf">
+
 Puzzle 3 – A more complicated puzzle in which the player must use a cube to weigh down one side of the scales in order to reach a second cube.
+
+<img width="515" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/0e839705-411d-41d7-aa0c-0386cedeb96c">
 
 ### Level 5 – Fans
 This level introduces fans that can lift the player and cubes, but only when they are shrunk.
