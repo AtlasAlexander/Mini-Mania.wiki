@@ -397,6 +397,20 @@ The catwalk will be used as a different viewpoint of the level to give the playe
 
 _Diagrams that can be placed in the level to guide the player and give hints._
 
+## Puzzle 2
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92160446/f4e0e02b-c9be-459e-8662-bd88e4df8a30)
+
+1. The high platform which will be used to get across to the other side to get to the exit. The stairs will take you to the high platform.
+2. The first cube will be placed on the left side of the weighing scale which will help getting to the second cube which is not reachable until the weighing scale is tilted towards the higher platform where the second cube is.
+3. Both cubes will be placed on the right side of the weighing scale to hold the weight of the player to get across the platform to the exit.
+## Puzzle 3  
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92160446/cdbb07c2-937c-470d-8cc8-353589351ce0)
+
+1. Two cubes are needed to get across to open the door. The lava surrounding the weighing scale will be taken carefully by the player to not fall into the lava due to the weight of the player and bring the player down. The cubes will respwan back into position at the the start of the level if dropped in the lava.
+2. The platform will the player to get across to the exit platform. Will also give the player time to continue the puzzle.
+3. Two buttons + Two cubes to get access to the exit door.
+
+
 # Medieval (Turret) Levels
 These levels take place within a medieval castle built by "Grandpa", designed to be visually unique and fresh in it's style, matching the new dynamic gameplay provided by the turrets, the only projectile obstacles.
 
