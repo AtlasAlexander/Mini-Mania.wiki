@@ -45,6 +45,8 @@ Fans – Fan can lift up the player and objects such as cubes, if they are shrun
 
 Turrets – Turrets and stationary objects that shoot projectiles at the player. If the player is hit by a projectile, they are respawned at their last checkpoint. 
 
+<img width="253" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/e4c613fe-64c2-4455-871d-8c225cfda50e">
+
 Weighing Scales – This is a large set of ‘old-fashioned’ weighing scales that the player can walk on and put cubes on. One side of the scales will lower if heavy objects are on it, such as the player or cube when they are large. This will make the other side of the scales rise.
 
 ## Levels
@@ -104,7 +106,11 @@ Puzzle 2 – A more difficult puzzle where there are multiple turrets that are s
 
 Puzzle 3 – The player must shrink themselves to enter an underground tunnel to avoid the turrets. 
 
+<img width="515" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/e138bb45-e027-4c6b-a1bc-48399e6819ac">
+
 Puzzle 4 – A challenging final puzzle in which the player must shoot a cube sitting on a button through two mirrors to open the door, and then use good timing to avoid all of the turrets projectiles on the way to the door.
+
+<img width="515" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/cde42679-9f75-4cc8-91d9-b7d36fe15b7d">
 
 ### Level 4 – Scales
 This level focuses on the interesting physics interactions that come from puzzles involving the weighing scales.
