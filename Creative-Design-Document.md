@@ -43,6 +43,8 @@ Lasers – Lasers are obstacles to the player that will respawn the player at th
 
 Fans – Fan can lift up the player and objects such as cubes, if they are shrunk. If the player or cube are large they can walk over the fan without being lifted.
 
+<img width="339" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/f73df8ad-2dfe-400b-8d7a-9de558252a37">
+
 Turrets – Turrets and stationary objects that shoot projectiles at the player. If the player is hit by a projectile, they are respawned at their last checkpoint. 
 
 <img width="253" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/e4c613fe-64c2-4455-871d-8c225cfda50e">
@@ -144,13 +146,21 @@ This level introduces fans that can lift the player and cubes, but only when the
 
 Puzzle 1 – A simple small room puzzle in which the player must shrink themselves to be lifted by the fan to reach the door.
 
+<img width="599" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/bbeef3ce-c01c-407b-b6bc-4cb286469b79">
+
 Puzzle 2 – This puzzle teaches the player that cubes can also be lifted by the fan when they are shrunk.
+
+<img width="600" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/3dd369c1-1f5f-424a-bad4-89070380e374">
 
 Puzzle 3 – The player must navigate across a row of fans while shrinking and growing themselves to avoid lasers.
 
 Puzzle 4 -  A challenging puzzle in which the player must stand on a specific fan while ‘Grown’ in order to line up a shot at a cube. This teaches the player that they can use cubes to climb up to higher areas and that sometimes they do not want to be lifted by fans.
 
+<img width="583" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/a3c96de4-29f0-4c5c-930b-7bd194b3a4a1">
+
 Puzzle 5 – A difficult multi-step puzzle in which the player must use fans to ascend up a very tall room. The room has a centre pillar with mirrors on it so that the player can grow and shrink themself. The rooms also has a series of puzzles with fans and lasers, meant to test the players skills and knowledge of the mechanics.
+
+<img width="580" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/d1fda448-2a25-4e22-baa8-eb8ea3b974e2">
 
 ## Controls
 This game has a simple control scheme that can be easily learned. The game can be controlled with either mouse and keyboard, or controller. The control scheme can also be changed in the setting menu.
@@ -194,6 +204,11 @@ Some oversized (compared to the player) objects can be seen in the environment t
 Simple low poly assets were used with mostly neutral colours, so that they do not distract the player from the important things in the environment such as cubes and buttons. 
 
 <img width="439" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/9cced9ca-9fb0-4771-853e-ee3e0ab690b3">
+
+<img width="426" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/1f823bb8-a763-4769-bd11-bd4a51d95a92">
+
+<img width="577" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/4465a845-a53d-45b5-a7f4-2a5b016df51b">
+
 
 ## Audio
 (We need something written here about the audio: why we chose the sound effects, how it relates to the rest of the game, what is informs the player, music choice etc.)
