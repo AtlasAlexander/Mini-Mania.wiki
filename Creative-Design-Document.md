@@ -17,6 +17,7 @@ The core gameplay loop can be defined on a level-by-level basis. The player is d
 
 ### Mechanics
 Shrink/Grow Gun – This is the main tool at the players disposal. The player can shoot certain objects in the environment, such as cubes, to change their size. 
+
 <img width="249" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/ff366d9d-a4b6-42ee-8c9c-ee6a3194f0d6">
 
 
