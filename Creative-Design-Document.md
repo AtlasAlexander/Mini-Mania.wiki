@@ -96,7 +96,11 @@ The turrets level introduces a new obstacle in the turret, and puts the player i
 
 Puzzle 1 – A small room puzzle in which the player is introduced to one turret and must avoid its projectiles.
 
+<img width="515" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/aee14658-f01f-4157-adf0-2f6c28b5f516">
+
 Puzzle 2 – A more difficult puzzle where there are multiple turrets that are shooting at the player. The player can use barrels for cover and create more cover for themselves by growing some cubes in the environment.
+
+<img width="514" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/38a5aa0f-b157-461b-8f41-54240255a390">
 
 Puzzle 3 – The player must shrink themselves to enter an underground tunnel to avoid the turrets. 
 
