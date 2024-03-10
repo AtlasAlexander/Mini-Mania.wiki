@@ -409,7 +409,8 @@ _Diagrams that can be placed in the level to guide the player and give hints._
 1. Two cubes are needed to get across to open the door. The lava surrounding the weighing scale will be taken carefully by the player to not fall into the lava due to the weight of the player and bring the player down. The cubes will respwan back into position at the the start of the level if dropped in the lava.
 2. The platform will the player to get across to the exit platform. Will also give the player time to continue the puzzle.
 3. Two buttons + Two cubes to get access to the exit door.
-
+## Puzzle 4
+![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92160446/755c78c5-6b48-4c67-a5d0-89ee4dd0257a)
 
 # Medieval (Turret) Levels
 These levels take place within a medieval castle built by "Grandpa", designed to be visually unique and fresh in it's style, matching the new dynamic gameplay provided by the turrets, the only projectile obstacles.
