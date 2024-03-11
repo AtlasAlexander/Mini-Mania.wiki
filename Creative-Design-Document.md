@@ -122,7 +122,13 @@ Puzzle 3 – The player must shrink themselves to enter an underground tunnel to
 
 <img width="515" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/e138bb45-e027-4c6b-a1bc-48399e6819ac">
 
-Puzzle 4 – A challenging final puzzle in which the player must shoot a cube sitting on a button through two mirrors to open the door, and then use good timing to avoid all of the turrets projectiles on the way to the door.
+puzzle 4 - The player is introduced to shrinkable turrets and must shrink a turret to avoid it on their way to the final puzzle.
+
+![TurretL3 51](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/062cd203-0f78-4612-bca5-430ad067befc)
+![TurretL3 52](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/06dec2e6-5bcc-4d6d-979f-fb341e516816)
+
+
+Puzzle 5 – A challenging final puzzle in which the player must shoot a cube sitting on a button through two mirrors to open the door, and then use good timing to avoid all of the turrets projectiles on the way to the door, with the ability to shrink the turrets to help avoid their projectiles.
 
 <img width="515" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/cde42679-9f75-4cc8-91d9-b7d36fe15b7d">
 
