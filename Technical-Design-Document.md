@@ -443,11 +443,16 @@ Level 3 was adapted to have greater depth, rather than using the mirror to shrin
 
 ![ML390](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/b0d82d05-60ec-443a-b23f-1283039c752c)
 
-
 ### Level 4
+After playtesting, it was indicated by multiple players that being able to shrink turrets would be a good addition to the game. This level introduces shrinkable turrets that are visually distinctive. To complete, players must simply shrink the turret in front of them so that it is too small to see out of the hole it is in, allowing the player to simply walk around it and progress to the next level.
+
+![ML3 5](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92175527/8feda30f-2b3f-47c8-98c1-b8ce22d30f99)
+
+
+### Level 5
 The left of the image shows the initial concept sketch that was implemented in engine, and the right shows the updated concept sketch after playtesting the implementation of the original design.
 
-Level 4 was updated for the implementation in engine to accommodate for the mirror implementation. Having 1 mirror on a wall did not produce the correct angle to grow the cube that is on top of the opposite wall, creating the idea of adding multiple mirrors for the shots to bounce between before hitting and growing the cube needed to open the portcullis door. For this implementation to work, the mirrors had to be located where the updated sketch indicates.
+Level 5 was updated for the implementation in engine to accommodate for the mirror implementation. Having 1 mirror on a wall did not produce the correct angle to grow the cube that is on top of the opposite wall, creating the idea of adding multiple mirrors for the shots to bounce between before hitting and growing the cube needed to open the portcullis door. For this implementation to work, the mirrors had to be located where the updated sketch indicates.
 
 The medieval turret levels are designed to be visually distinctive to freshen up gameplay while still fitting with the overall theme as "Grandpa" can theoretically make any environment within his room, because of this, the gameplay of the level was deigned to feel unique, like the setting. this is not only done through the turrets being the only projectile obstacles, but also through moving castle walls, small walls move between visually telegraphed positions with turrets at the end firing. This was updated to include more walls and turrets from the original concept sketch. These walls move slowly, allowing for the player to use them for cover from the turrets without relying too heavily on movement, and with a heavier focus on which walls to follow at the correct timing to solve the puzzle, the turrets were also changed to shrinkable turrets after feedback from playtesting revealed the desire from players for shrinking turrets. Shrinking turrets were added to this level after their introductory level in the previous room as it further reinforces the puzzle element over the movement elements, and reduces the difficulty as once shrunk the turrets cannot hit the player, reducing frustration felt from the level in previous playtests. Barrels' are placed at points for safe spaces, allowing players to calculate their next path, removing the need for constant movement. Playtesting also saw the addition of barrels' to protect the player while preforming the mirror shot needed to open the portcullis door.
 
