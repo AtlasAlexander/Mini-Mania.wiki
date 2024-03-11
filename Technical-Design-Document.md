@@ -237,6 +237,10 @@ The players gravity is turned off/on when the player enters/exits the collider.
 
 The Fan script lifts the player using the players character controller component, and lifts objects by adding a velocity to the rigidbody.
 
+A small liftable object will only be lifted if it is not in the players hands, to stop the item being ripped out of the players hands. Code Below:
+
+<img width="673" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/02aa3e04-1c1b-4be2-af89-27de6bd6ff9a">
+
 
 ## Jump Pad
 
