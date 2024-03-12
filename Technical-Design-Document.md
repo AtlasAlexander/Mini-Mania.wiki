@@ -421,13 +421,17 @@ _Diagrams that can be placed in the level to guide the player and give hints._
 3. Two buttons + Two cubes to get access to the exit door.
 ## Puzzle 5
 ![team2 drawio](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92368679/b06ba689-2f98-48ae-9401-83b887ecf210)
-1. Putting cube1 on the scales and standing on the other side of the weighing scales, shrink cube1 to lift the player, so the player can get to the platform.
+1. Put cube 1 on the scales and stand on the other side of the weighing scales; shrink cube 1 to lift the player so the player can get to the platform.
 2. Grow cube 2 will activate button 1 to open the door.
 3. Grow cube 3 to activate button 2 to turn off the laser. 
 4. The player now can get cube2 and cube1 and puts them on the exit buttons to get access to the exit.
 
 ## Puzzle 6
-
+![team3 drawio (1)](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92368679/f0f1f576-bdb2-4f49-b330-16e6f87b83cf)
+1. One cube is needed to get across to open the door. The lava surrounds the weighing scale. Players need to shrink themselves (with a mirror) and use the weighing scales to go to the other side of the platform.
+2. Grow cube 1 to open the door.
+3. Grow cube 2 to turn off the laser; players must shrink themselves to get cube 1.
+4. Bring cube 1 and put it on the button to get the exit door open by going through the weighing scale and laser2.
 
 # Medieval (Turret) Levels
 These levels take place within a medieval castle built by "Grandpa", designed to be visually unique and fresh in it's style, matching the new dynamic gameplay provided by the turrets, the only projectile obstacles.
