@@ -416,6 +416,9 @@ _Diagrams that can be placed in the level to guide the player and give hints._
 ## Puzzle 4
 ![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92160446/755c78c5-6b48-4c67-a5d0-89ee4dd0257a)
 
+1. Player needs to use a cube to get onto the platform with the other cube on it.
+2. Player gets the second cube down.
+3. Two buttons + Two cubes to get access to the exit door.
 ## Puzzle 5
 ![team2 drawio](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92368679/b06ba689-2f98-48ae-9401-83b887ecf210)
 1. Putting cube1 on the scales and standing on the other side of the weighing scales, shrink cube1 to lift the player, so the player can get to the platform.
