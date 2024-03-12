@@ -416,6 +416,16 @@ _Diagrams that can be placed in the level to guide the player and give hints._
 ## Puzzle 4
 ![image](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92160446/755c78c5-6b48-4c67-a5d0-89ee4dd0257a)
 
+## Puzzle 5
+![team2 drawio](https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92368679/b06ba689-2f98-48ae-9401-83b887ecf210)
+1. Putting cube1 on the scales and standing on the other side of the weighing scales, shrink cube1 to lift the player, so the player can get to the platform.
+2. Grow cube 2 will activate button 1 to open the door.
+3. Grow cube 3 to activate button 2 to turn off the laser. 
+4. The player now can get cube2 and cube1 and puts them on the exit buttons to get access to the exit.
+
+## Puzzle 6
+
+
 # Medieval (Turret) Levels
 These levels take place within a medieval castle built by "Grandpa", designed to be visually unique and fresh in it's style, matching the new dynamic gameplay provided by the turrets, the only projectile obstacles.
 
