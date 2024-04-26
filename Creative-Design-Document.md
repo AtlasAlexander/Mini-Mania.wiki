@@ -45,7 +45,7 @@ Fans – Fan can lift up the player and objects such as cubes, if they are shrun
 
 <img width="339" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/f73df8ad-2dfe-400b-8d7a-9de558252a37">
 
-Turrets – Turrets and stationary objects that shoot projectiles at the player. If the player is hit by a projectile, they are respawned at their last checkpoint. 
+Turrets – Turrets and stationary objects that shoot projectiles at the player. If the player is hit by a projectile, they are stunned and then if hit while stunned they are respawned at their last checkpoint. 
 
 <img width="253" alt="image" src="https://github.com/AlexAlmuaini/Pixel-Playgroud-Repo/assets/92159221/e4c613fe-64c2-4455-871d-8c225cfda50e">
 
